@@ -134,7 +134,7 @@ drive_get(id = "root") |> drive_reveal("path")
 # set up some files to get by path
 alfalfa <- drive_mkdir("alfalfa")
 #> Created Drive file:
-#> • alfalfa <id: 10MaMmiHpv2RZCGxW9SbCSKH_SWt_SjB1>
+#> • alfalfa <id: 11i3OrEGQAubEvYTJgbgGyMsBF1sD85yy>
 #> With MIME type:
 #> • application/vnd.google-apps.folder
 broccoli <- drive_upload(
@@ -144,7 +144,7 @@ broccoli <- drive_upload(
 #> Local file:
 #> • /home/runner/work/_temp/Library/googledrive/extdata/example_files/chicken.txt
 #> Uploaded into Drive file:
-#> • broccoli <id: 1q3b3kSCDgeoqOhwl33P8xCwgEyDFS2cK>
+#> • broccoli <id: 1mhnaTfYwVE1VkwHMb4PjtSyEPSzIk7-0>
 #> With MIME type:
 #> • text/plain
 drive_get("broccoli")
@@ -152,33 +152,33 @@ drive_get("broccoli")
 #> # A dribble: 1 × 4
 #>   name     path     id                                drive_resource   
 #>   <chr>    <chr>    <drv_id>                          <list>           
-#> 1 broccoli broccoli 1q3b3kSCDgeoqOhwl33P8xCwgEyDFS2cK <named list [44]>
+#> 1 broccoli broccoli 1mhnaTfYwVE1VkwHMb4PjtSyEPSzIk7-0 <named list [44]>
 drive_get("alfalfa/broccoli")
 #> ✔ The input `path` resolved to exactly 1 file.
 #> # A dribble: 1 × 4
 #>   name     path             id       drive_resource   
 #>   <chr>    <chr>            <drv_id> <list>           
-#> 1 broccoli alfalfa/broccoli 1q3b3kS… <named list [44]>
+#> 1 broccoli alfalfa/broccoli 1mhnaTf… <named list [44]>
 drive_get("~/alfalfa/broccoli")
 #> ✔ The input `path` resolved to exactly 1 file.
 #> # A dribble: 1 × 4
 #>   name     path               id       drive_resource   
 #>   <chr>    <chr>              <drv_id> <list>           
-#> 1 broccoli ~/alfalfa/broccoli 1q3b3kS… <named list [44]>
+#> 1 broccoli ~/alfalfa/broccoli 1mhnaTf… <named list [44]>
 drive_get(c("broccoli", "alfalfa/", "~/alfalfa/broccoli"))
 #> ! 1 file in the output is associated with more than 1 input `path`
-#>   broccoli <id: 1q3b3kSCDgeoqOhwl33P8xCwgEyDFS2cK>
+#>   broccoli <id: 1mhnaTfYwVE1VkwHMb4PjtSyEPSzIk7-0>
 #> ✔ All 3 input `path`s resolved to exactly 1 file.
 #> # A dribble: 2 × 4
 #>   name     path               id       drive_resource   
 #>   <chr>    <chr>              <drv_id> <list>           
-#> 1 broccoli ~/alfalfa/broccoli 1q3b3kS… <named list [45]>
-#> 2 alfalfa  ~/alfalfa/         10MaMmi… <named list [36]>
+#> 1 broccoli ~/alfalfa/broccoli 1mhnaTf… <named list [44]>
+#> 2 alfalfa  ~/alfalfa/         11i3OrE… <named list [36]>
 
 # Clean up
 drive_rm(alfalfa)
 #> File deleted:
-#> • alfalfa <id: 10MaMmiHpv2RZCGxW9SbCSKH_SWt_SjB1>
+#> • alfalfa <id: 11i3OrEGQAubEvYTJgbgGyMsBF1sD85yy>
 
 if (FALSE) { # \dontrun{
 # The examples below are indicative of correct syntax.
