@@ -174,7 +174,7 @@
 <div class="sourceCode cell-code" id="cb3"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">folder</span> <span class="op">&lt;-</span> <span class="fu"><a href="../reference/drive_mkdir.html">drive_mkdir</a></span><span class="op">(</span><span class="st">"upload-into-me-article-demo"</span><span class="op">)</span></span>
 <span><span class="co">#&gt; Created Drive file:</span></span>
-<span><span class="co">#&gt; • 'upload-into-me-article-demo' &lt;id: 1GsFMMrH4Bbfg67-GLgLbtTJ8A36fI6Hl&gt;</span></span>
+<span><span class="co">#&gt; • 'upload-into-me-article-demo' &lt;id: 1Mxi68AzdUwLZvk6CQzXcgpsCqWTjf3t8&gt;</span></span>
 <span><span class="co">#&gt; With MIME type:</span></span>
 <span><span class="co">#&gt; • 'application/vnd.google-apps.folder'</span></span>
 <span><span class="fu"><a href="../reference/googledrive-configuration.html">with_drive_quiet</a></span><span class="op">(</span></span>
@@ -188,14 +188,14 @@
 <span><span class="co">#&gt; # A dribble: 8 × 3</span></span>
 <span><span class="co">#&gt;   name            id                                drive_resource   </span></span>
 <span><span class="co">#&gt;   &lt;chr&gt;           &lt;drv_id&gt;                          &lt;list&gt;           </span></span>
-<span><span class="co">#&gt; 1 r_logo.jpg      1mSQ9b0-eXN2Q9tBpxyH0W7BxAn5WIUZX &lt;named list [46]&gt;</span></span>
-<span><span class="co">#&gt; 2 r_about.html    1SKk-DmIZI-mOP6IxoRDQxFsn6Prh9p6F &lt;named list [45]&gt;</span></span>
-<span><span class="co">#&gt; 3 markdown.md     1mVnvx8Lp-Noj6JRpnI1jDMNgtTamARww &lt;named list [44]&gt;</span></span>
-<span><span class="co">#&gt; 4 imdb_latin1.csv 1Qt7Y-pqekaiBKa2Q00PFjY8f_PAygUy7 &lt;named list [45]&gt;</span></span>
-<span><span class="co">#&gt; 5 chicken.txt     17DwyammhrjF9z-4HV39RHpYO7W6va_QA &lt;named list [45]&gt;</span></span>
-<span><span class="co">#&gt; 6 chicken.pdf     1O1146lWIvGdsyPqq3J-AOPWG2XBNp47Y &lt;named list [45]&gt;</span></span>
-<span><span class="co">#&gt; 7 chicken.jpg     13iKnG2jOcXmhgHo-HgRzuyGNqJ2Ix_wL &lt;named list [46]&gt;</span></span>
-<span><span class="co">#&gt; 8 chicken.csv     1ofL4oGn95yAlKicuqMKXc1R_FPksFXpa &lt;named list [44]&gt;</span></span></code></pre></div>
+<span><span class="co">#&gt; 1 r_logo.jpg      1e6owOYG031PtNAQsF3q9qCiGa__Fh7x3 &lt;named list [46]&gt;</span></span>
+<span><span class="co">#&gt; 2 r_about.html    1D97VWNtwocEaZryzxNLM2QOfn5LjZtpC &lt;named list [45]&gt;</span></span>
+<span><span class="co">#&gt; 3 markdown.md     1DBdd10AvdQv8uXGkTgn28rYl-4cplp85 &lt;named list [44]&gt;</span></span>
+<span><span class="co">#&gt; 4 imdb_latin1.csv 14rtXScKH2VFI3-1G6ZgxhHlRY3KfPJjD &lt;named list [44]&gt;</span></span>
+<span><span class="co">#&gt; 5 chicken.txt     1iGtRjtJdNrBsd3zvC9zSTXU4y52rPJIP &lt;named list [45]&gt;</span></span>
+<span><span class="co">#&gt; 6 chicken.pdf     19vfbV9t4W7mcUacDNdiXEqjcmPVahHev &lt;named list [45]&gt;</span></span>
+<span><span class="co">#&gt; 7 chicken.jpg     1uMCkiF9M2bq5e9-qiTMpIIqQhnq6wlu2 &lt;named list [46]&gt;</span></span>
+<span><span class="co">#&gt; 8 chicken.csv     1CA8Zn0bdy0TYUKnr4h9NRU7-2EinItGv &lt;named list [44]&gt;</span></span></code></pre></div>
 </div>
 <p>Now let’s reflect on the <code>files</code> object returned by this operation. <code>files</code> is a list of <strong>dribbles</strong>, one per uploaded file.</p>
 <div class="cell">
@@ -219,14 +219,14 @@
 <span><span class="co">#&gt; # A dribble: 8 × 3</span></span>
 <span><span class="co">#&gt;   name            id                                drive_resource   </span></span>
 <span><span class="co">#&gt;   &lt;chr&gt;           &lt;drv_id&gt;                          &lt;list&gt;           </span></span>
-<span><span class="co">#&gt; 1 chicken.csv     1ofL4oGn95yAlKicuqMKXc1R_FPksFXpa &lt;named list [44]&gt;</span></span>
-<span><span class="co">#&gt; 2 chicken.jpg     13iKnG2jOcXmhgHo-HgRzuyGNqJ2Ix_wL &lt;named list [46]&gt;</span></span>
-<span><span class="co">#&gt; 3 chicken.pdf     1O1146lWIvGdsyPqq3J-AOPWG2XBNp47Y &lt;named list [44]&gt;</span></span>
-<span><span class="co">#&gt; 4 chicken.txt     17DwyammhrjF9z-4HV39RHpYO7W6va_QA &lt;named list [44]&gt;</span></span>
-<span><span class="co">#&gt; 5 imdb_latin1.csv 1Qt7Y-pqekaiBKa2Q00PFjY8f_PAygUy7 &lt;named list [44]&gt;</span></span>
-<span><span class="co">#&gt; 6 markdown.md     1mVnvx8Lp-Noj6JRpnI1jDMNgtTamARww &lt;named list [44]&gt;</span></span>
-<span><span class="co">#&gt; 7 r_about.html    1SKk-DmIZI-mOP6IxoRDQxFsn6Prh9p6F &lt;named list [44]&gt;</span></span>
-<span><span class="co">#&gt; 8 r_logo.jpg      1mSQ9b0-eXN2Q9tBpxyH0W7BxAn5WIUZX &lt;named list [46]&gt;</span></span></code></pre></div>
+<span><span class="co">#&gt; 1 chicken.csv     1CA8Zn0bdy0TYUKnr4h9NRU7-2EinItGv &lt;named list [44]&gt;</span></span>
+<span><span class="co">#&gt; 2 chicken.jpg     1uMCkiF9M2bq5e9-qiTMpIIqQhnq6wlu2 &lt;named list [46]&gt;</span></span>
+<span><span class="co">#&gt; 3 chicken.pdf     19vfbV9t4W7mcUacDNdiXEqjcmPVahHev &lt;named list [44]&gt;</span></span>
+<span><span class="co">#&gt; 4 chicken.txt     1iGtRjtJdNrBsd3zvC9zSTXU4y52rPJIP &lt;named list [44]&gt;</span></span>
+<span><span class="co">#&gt; 5 imdb_latin1.csv 14rtXScKH2VFI3-1G6ZgxhHlRY3KfPJjD &lt;named list [44]&gt;</span></span>
+<span><span class="co">#&gt; 6 markdown.md     1DBdd10AvdQv8uXGkTgn28rYl-4cplp85 &lt;named list [44]&gt;</span></span>
+<span><span class="co">#&gt; 7 r_about.html    1D97VWNtwocEaZryzxNLM2QOfn5LjZtpC &lt;named list [44]&gt;</span></span>
+<span><span class="co">#&gt; 8 r_logo.jpg      1e6owOYG031PtNAQsF3q9qCiGa__Fh7x3 &lt;named list [46]&gt;</span></span></code></pre></div>
 </div>
 <p>Below we show another way to finesse this by using a variant of <code><a href="https://purrr.tidyverse.org/reference/map.html" class="external-link">purrr::map()</a></code> that does this for us, namely <code><a href="https://purrr.tidyverse.org/reference/map_dfr.html" class="external-link">map_dfr()</a></code>.</p>
 </section><section class="level3"><h3 id="rename">Rename<a class="anchor" aria-label="anchor" href="#rename"></a>
@@ -235,47 +235,47 @@
 <div class="cell">
 <div class="sourceCode cell-code" id="cb7"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="op">(</span><span class="va">new_names</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://glue.tidyverse.org/reference/glue.html" class="external-link">glue</a></span><span class="op">(</span><span class="st">"{Sys.Date()}_{basename(local_files)}"</span><span class="op">)</span><span class="op">)</span></span>
-<span><span class="co">#&gt; 2026-11-28_chicken.csv</span></span>
-<span><span class="co">#&gt; 2026-11-28_chicken.jpg</span></span>
-<span><span class="co">#&gt; 2026-11-28_chicken.pdf</span></span>
-<span><span class="co">#&gt; 2026-11-28_chicken.txt</span></span>
-<span><span class="co">#&gt; 2026-11-28_imdb_latin1.csv</span></span>
-<span><span class="co">#&gt; 2026-11-28_markdown.md</span></span>
-<span><span class="co">#&gt; 2026-11-28_r_about.html</span></span>
-<span><span class="co">#&gt; 2026-11-28_r_logo.jpg</span></span>
+<span><span class="co">#&gt; 2026-11-29_chicken.csv</span></span>
+<span><span class="co">#&gt; 2026-11-29_chicken.jpg</span></span>
+<span><span class="co">#&gt; 2026-11-29_chicken.pdf</span></span>
+<span><span class="co">#&gt; 2026-11-29_chicken.txt</span></span>
+<span><span class="co">#&gt; 2026-11-29_imdb_latin1.csv</span></span>
+<span><span class="co">#&gt; 2026-11-29_markdown.md</span></span>
+<span><span class="co">#&gt; 2026-11-29_r_about.html</span></span>
+<span><span class="co">#&gt; 2026-11-29_r_logo.jpg</span></span>
 <span><span class="va">files_dribble</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://purrr.tidyverse.org/reference/map_dfr.html" class="external-link">map2_dfr</a></span><span class="op">(</span><span class="va">files</span>, <span class="va">new_names</span>, <span class="va">drive_rename</span><span class="op">)</span></span>
 <span><span class="co">#&gt; Original file:</span></span>
-<span><span class="co">#&gt; • 'chicken.csv' &lt;id: 1ofL4oGn95yAlKicuqMKXc1R_FPksFXpa&gt;</span></span>
+<span><span class="co">#&gt; • 'chicken.csv' &lt;id: 1CA8Zn0bdy0TYUKnr4h9NRU7-2EinItGv&gt;</span></span>
 <span><span class="co">#&gt; Has been renamed:</span></span>
-<span><span class="co">#&gt; • '2026-11-28_chicken.csv' &lt;id: 1ofL4oGn95yAlKicuqMKXc1R_FPksFXpa&gt;</span></span>
+<span><span class="co">#&gt; • '2026-11-29_chicken.csv' &lt;id: 1CA8Zn0bdy0TYUKnr4h9NRU7-2EinItGv&gt;</span></span>
 <span><span class="co">#&gt; Original file:</span></span>
-<span><span class="co">#&gt; • 'chicken.jpg' &lt;id: 13iKnG2jOcXmhgHo-HgRzuyGNqJ2Ix_wL&gt;</span></span>
+<span><span class="co">#&gt; • 'chicken.jpg' &lt;id: 1uMCkiF9M2bq5e9-qiTMpIIqQhnq6wlu2&gt;</span></span>
 <span><span class="co">#&gt; Has been renamed:</span></span>
-<span><span class="co">#&gt; • '2026-11-28_chicken.jpg' &lt;id: 13iKnG2jOcXmhgHo-HgRzuyGNqJ2Ix_wL&gt;</span></span>
+<span><span class="co">#&gt; • '2026-11-29_chicken.jpg' &lt;id: 1uMCkiF9M2bq5e9-qiTMpIIqQhnq6wlu2&gt;</span></span>
 <span><span class="co">#&gt; Original file:</span></span>
-<span><span class="co">#&gt; • 'chicken.pdf' &lt;id: 1O1146lWIvGdsyPqq3J-AOPWG2XBNp47Y&gt;</span></span>
+<span><span class="co">#&gt; • 'chicken.pdf' &lt;id: 19vfbV9t4W7mcUacDNdiXEqjcmPVahHev&gt;</span></span>
 <span><span class="co">#&gt; Has been renamed:</span></span>
-<span><span class="co">#&gt; • '2026-11-28_chicken.pdf' &lt;id: 1O1146lWIvGdsyPqq3J-AOPWG2XBNp47Y&gt;</span></span>
+<span><span class="co">#&gt; • '2026-11-29_chicken.pdf' &lt;id: 19vfbV9t4W7mcUacDNdiXEqjcmPVahHev&gt;</span></span>
 <span><span class="co">#&gt; Original file:</span></span>
-<span><span class="co">#&gt; • 'chicken.txt' &lt;id: 17DwyammhrjF9z-4HV39RHpYO7W6va_QA&gt;</span></span>
+<span><span class="co">#&gt; • 'chicken.txt' &lt;id: 1iGtRjtJdNrBsd3zvC9zSTXU4y52rPJIP&gt;</span></span>
 <span><span class="co">#&gt; Has been renamed:</span></span>
-<span><span class="co">#&gt; • '2026-11-28_chicken.txt' &lt;id: 17DwyammhrjF9z-4HV39RHpYO7W6va_QA&gt;</span></span>
+<span><span class="co">#&gt; • '2026-11-29_chicken.txt' &lt;id: 1iGtRjtJdNrBsd3zvC9zSTXU4y52rPJIP&gt;</span></span>
 <span><span class="co">#&gt; Original file:</span></span>
-<span><span class="co">#&gt; • 'imdb_latin1.csv' &lt;id: 1Qt7Y-pqekaiBKa2Q00PFjY8f_PAygUy7&gt;</span></span>
+<span><span class="co">#&gt; • 'imdb_latin1.csv' &lt;id: 14rtXScKH2VFI3-1G6ZgxhHlRY3KfPJjD&gt;</span></span>
 <span><span class="co">#&gt; Has been renamed:</span></span>
-<span><span class="co">#&gt; • '2026-11-28_imdb_latin1.csv' &lt;id: 1Qt7Y-pqekaiBKa2Q00PFjY8f_PAygUy7&gt;</span></span>
+<span><span class="co">#&gt; • '2026-11-29_imdb_latin1.csv' &lt;id: 14rtXScKH2VFI3-1G6ZgxhHlRY3KfPJjD&gt;</span></span>
 <span><span class="co">#&gt; Original file:</span></span>
-<span><span class="co">#&gt; • 'markdown.md' &lt;id: 1mVnvx8Lp-Noj6JRpnI1jDMNgtTamARww&gt;</span></span>
+<span><span class="co">#&gt; • 'markdown.md' &lt;id: 1DBdd10AvdQv8uXGkTgn28rYl-4cplp85&gt;</span></span>
 <span><span class="co">#&gt; Has been renamed:</span></span>
-<span><span class="co">#&gt; • '2026-11-28_markdown.md' &lt;id: 1mVnvx8Lp-Noj6JRpnI1jDMNgtTamARww&gt;</span></span>
+<span><span class="co">#&gt; • '2026-11-29_markdown.md' &lt;id: 1DBdd10AvdQv8uXGkTgn28rYl-4cplp85&gt;</span></span>
 <span><span class="co">#&gt; Original file:</span></span>
-<span><span class="co">#&gt; • 'r_about.html' &lt;id: 1SKk-DmIZI-mOP6IxoRDQxFsn6Prh9p6F&gt;</span></span>
+<span><span class="co">#&gt; • 'r_about.html' &lt;id: 1D97VWNtwocEaZryzxNLM2QOfn5LjZtpC&gt;</span></span>
 <span><span class="co">#&gt; Has been renamed:</span></span>
-<span><span class="co">#&gt; • '2026-11-28_r_about.html' &lt;id: 1SKk-DmIZI-mOP6IxoRDQxFsn6Prh9p6F&gt;</span></span>
+<span><span class="co">#&gt; • '2026-11-29_r_about.html' &lt;id: 1D97VWNtwocEaZryzxNLM2QOfn5LjZtpC&gt;</span></span>
 <span><span class="co">#&gt; Original file:</span></span>
-<span><span class="co">#&gt; • 'r_logo.jpg' &lt;id: 1mSQ9b0-eXN2Q9tBpxyH0W7BxAn5WIUZX&gt;</span></span>
+<span><span class="co">#&gt; • 'r_logo.jpg' &lt;id: 1e6owOYG031PtNAQsF3q9qCiGa__Fh7x3&gt;</span></span>
 <span><span class="co">#&gt; Has been renamed:</span></span>
-<span><span class="co">#&gt; • '2026-11-28_r_logo.jpg' &lt;id: 1mSQ9b0-eXN2Q9tBpxyH0W7BxAn5WIUZX&gt;</span></span></code></pre></div>
+<span><span class="co">#&gt; • '2026-11-29_r_logo.jpg' &lt;id: 1e6owOYG031PtNAQsF3q9qCiGa__Fh7x3&gt;</span></span></code></pre></div>
 </div>
 <p>We use <code><a href="https://purrr.tidyverse.org/reference/map_dfr.html" class="external-link">purrr::map2_dfr()</a></code> to work through <code>files</code>, the list of dribbles (= Drive files), and <code>new_names</code>, the vector of new names, and row bind the returned dribbles into a single dribble holding all files.</p>
 <p>Let’s check on the contents of this folder again to confirm the new names:</p>
@@ -285,14 +285,14 @@
 <span><span class="co">#&gt; # A dribble: 8 × 3</span></span>
 <span><span class="co">#&gt;   name                       id                                drive_resource   </span></span>
 <span><span class="co">#&gt;   &lt;chr&gt;                      &lt;drv_id&gt;                          &lt;list&gt;           </span></span>
-<span><span class="co">#&gt; 1 2026-11-28_r_logo.jpg      1mSQ9b0-eXN2Q9tBpxyH0W7BxAn5WIUZX &lt;named list [46]&gt;</span></span>
-<span><span class="co">#&gt; 2 2026-11-28_r_about.html    1SKk-DmIZI-mOP6IxoRDQxFsn6Prh9p6F &lt;named list [45]&gt;</span></span>
-<span><span class="co">#&gt; 3 2026-11-28_markdown.md     1mVnvx8Lp-Noj6JRpnI1jDMNgtTamARww &lt;named list [44]&gt;</span></span>
-<span><span class="co">#&gt; 4 2026-11-28_imdb_latin1.csv 1Qt7Y-pqekaiBKa2Q00PFjY8f_PAygUy7 &lt;named list [45]&gt;</span></span>
-<span><span class="co">#&gt; 5 2026-11-28_chicken.txt     17DwyammhrjF9z-4HV39RHpYO7W6va_QA &lt;named list [45]&gt;</span></span>
-<span><span class="co">#&gt; 6 2026-11-28_chicken.pdf     1O1146lWIvGdsyPqq3J-AOPWG2XBNp47Y &lt;named list [45]&gt;</span></span>
-<span><span class="co">#&gt; 7 2026-11-28_chicken.jpg     13iKnG2jOcXmhgHo-HgRzuyGNqJ2Ix_wL &lt;named list [46]&gt;</span></span>
-<span><span class="co">#&gt; 8 2026-11-28_chicken.csv     1ofL4oGn95yAlKicuqMKXc1R_FPksFXpa &lt;named list [44]&gt;</span></span></code></pre></div>
+<span><span class="co">#&gt; 1 2026-11-29_r_logo.jpg      1e6owOYG031PtNAQsF3q9qCiGa__Fh7x3 &lt;named list [46]&gt;</span></span>
+<span><span class="co">#&gt; 2 2026-11-29_r_about.html    1D97VWNtwocEaZryzxNLM2QOfn5LjZtpC &lt;named list [45]&gt;</span></span>
+<span><span class="co">#&gt; 3 2026-11-29_markdown.md     1DBdd10AvdQv8uXGkTgn28rYl-4cplp85 &lt;named list [44]&gt;</span></span>
+<span><span class="co">#&gt; 4 2026-11-29_imdb_latin1.csv 14rtXScKH2VFI3-1G6ZgxhHlRY3KfPJjD &lt;named list [44]&gt;</span></span>
+<span><span class="co">#&gt; 5 2026-11-29_chicken.txt     1iGtRjtJdNrBsd3zvC9zSTXU4y52rPJIP &lt;named list [45]&gt;</span></span>
+<span><span class="co">#&gt; 6 2026-11-29_chicken.pdf     19vfbV9t4W7mcUacDNdiXEqjcmPVahHev &lt;named list [45]&gt;</span></span>
+<span><span class="co">#&gt; 7 2026-11-29_chicken.jpg     1uMCkiF9M2bq5e9-qiTMpIIqQhnq6wlu2 &lt;named list [46]&gt;</span></span>
+<span><span class="co">#&gt; 8 2026-11-29_chicken.csv     1CA8Zn0bdy0TYUKnr4h9NRU7-2EinItGv &lt;named list [44]&gt;</span></span></code></pre></div>
 </div>
 <p>Let’s confirm that, by using <code>map2_df2()</code> instead of <code><a href="https://purrr.tidyverse.org/reference/map2.html" class="external-link">map2()</a></code>, we got a single dribble back, instead of a list of one-row dribbles:</p>
 <div class="cell">
@@ -301,14 +301,14 @@
 <span><span class="co">#&gt; # A dribble: 8 × 3</span></span>
 <span><span class="co">#&gt;   name                       id                                drive_resource   </span></span>
 <span><span class="co">#&gt;   &lt;chr&gt;                      &lt;drv_id&gt;                          &lt;list&gt;           </span></span>
-<span><span class="co">#&gt; 1 2026-11-28_chicken.csv     1ofL4oGn95yAlKicuqMKXc1R_FPksFXpa &lt;named list [44]&gt;</span></span>
-<span><span class="co">#&gt; 2 2026-11-28_chicken.jpg     13iKnG2jOcXmhgHo-HgRzuyGNqJ2Ix_wL &lt;named list [46]&gt;</span></span>
-<span><span class="co">#&gt; 3 2026-11-28_chicken.pdf     1O1146lWIvGdsyPqq3J-AOPWG2XBNp47Y &lt;named list [45]&gt;</span></span>
-<span><span class="co">#&gt; 4 2026-11-28_chicken.txt     17DwyammhrjF9z-4HV39RHpYO7W6va_QA &lt;named list [45]&gt;</span></span>
-<span><span class="co">#&gt; 5 2026-11-28_imdb_latin1.csv 1Qt7Y-pqekaiBKa2Q00PFjY8f_PAygUy7 &lt;named list [45]&gt;</span></span>
-<span><span class="co">#&gt; 6 2026-11-28_markdown.md     1mVnvx8Lp-Noj6JRpnI1jDMNgtTamARww &lt;named list [44]&gt;</span></span>
-<span><span class="co">#&gt; 7 2026-11-28_r_about.html    1SKk-DmIZI-mOP6IxoRDQxFsn6Prh9p6F &lt;named list [45]&gt;</span></span>
-<span><span class="co">#&gt; 8 2026-11-28_r_logo.jpg      1mSQ9b0-eXN2Q9tBpxyH0W7BxAn5WIUZX &lt;named list [46]&gt;</span></span></code></pre></div>
+<span><span class="co">#&gt; 1 2026-11-29_chicken.csv     1CA8Zn0bdy0TYUKnr4h9NRU7-2EinItGv &lt;named list [44]&gt;</span></span>
+<span><span class="co">#&gt; 2 2026-11-29_chicken.jpg     1uMCkiF9M2bq5e9-qiTMpIIqQhnq6wlu2 &lt;named list [46]&gt;</span></span>
+<span><span class="co">#&gt; 3 2026-11-29_chicken.pdf     19vfbV9t4W7mcUacDNdiXEqjcmPVahHev &lt;named list [45]&gt;</span></span>
+<span><span class="co">#&gt; 4 2026-11-29_chicken.txt     1iGtRjtJdNrBsd3zvC9zSTXU4y52rPJIP &lt;named list [45]&gt;</span></span>
+<span><span class="co">#&gt; 5 2026-11-29_imdb_latin1.csv 14rtXScKH2VFI3-1G6ZgxhHlRY3KfPJjD &lt;named list [44]&gt;</span></span>
+<span><span class="co">#&gt; 6 2026-11-29_markdown.md     1DBdd10AvdQv8uXGkTgn28rYl-4cplp85 &lt;named list [44]&gt;</span></span>
+<span><span class="co">#&gt; 7 2026-11-29_r_about.html    1D97VWNtwocEaZryzxNLM2QOfn5LjZtpC &lt;named list [45]&gt;</span></span>
+<span><span class="co">#&gt; 8 2026-11-29_r_logo.jpg      1e6owOYG031PtNAQsF3q9qCiGa__Fh7x3 &lt;named list [46]&gt;</span></span></code></pre></div>
 </div>
 <p>What if you wanted to get a list back, because your downstream operations include yet more <code><a href="https://purrr.tidyverse.org/reference/map.html" class="external-link">map()</a></code>ing? Then you would use <code><a href="https://purrr.tidyverse.org/reference/map2.html" class="external-link">map2()</a></code>.</p>
 <div class="cell">
@@ -332,7 +332,7 @@
 <div class="sourceCode cell-code" id="cb13"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="../reference/drive_rm.html">drive_rm</a></span><span class="op">(</span><span class="va">folder</span><span class="op">)</span></span>
 <span><span class="co">#&gt; File deleted:</span></span>
-<span><span class="co">#&gt; • 'upload-into-me-article-demo' &lt;id: 1GsFMMrH4Bbfg67-GLgLbtTJ8A36fI6Hl&gt;</span></span></code></pre></div>
+<span><span class="co">#&gt; • 'upload-into-me-article-demo' &lt;id: 1Mxi68AzdUwLZvk6CQzXcgpsCqWTjf3t8&gt;</span></span></code></pre></div>
 </div>
 </section></section><script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {

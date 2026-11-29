@@ -163,44 +163,44 @@ drive_reveal(files, "path")
 #> # A dribble: 10 × 4
 #>    name                 path                   id       drive_resource
 #>    <chr>                <chr>                  <drv_id> <list>        
-#>  1 name-squatter-rename ~/name-squatter-rename 1a1Tx4t… <named list>  
-#>  2 name-squatter-mv     ~/name-squatter-mv     1y2L44_… <named list>  
-#>  3 name-squatter-upload ~/name-squatter-upload 1l853e8… <named list>  
-#>  4 name-squatter-rename ~/name-squatter-rename 1n6Fk5L… <named list>  
-#>  5 name-squatter-mv     ~/name-squatter-mv     1CEWx7Q… <named list>  
-#>  6 name-squatter-upload ~/name-squatter-upload 1FhnCEb… <named list>  
-#>  7 name-squatter-rename ~/name-squatter-rename 1pPZ9tZ… <named list>  
-#>  8 name-squatter-mv     ~/name-squatter-mv     1iUrL7D… <named list>  
-#>  9 name-squatter-upload ~/name-squatter-upload 1T4OR0K… <named list>  
-#> 10 name-squatter-rename ~/name-squatter-rename 1EGebxL… <named list>  
+#>  1 name-squatter-rename ~/name-squatter-rename 1G3tmti… <named list>  
+#>  2 name-squatter-mv     ~/name-squatter-mv     1zoWnUt… <named list>  
+#>  3 name-squatter-upload ~/name-squatter-upload 1GVSUXU… <named list>  
+#>  4 name-squatter-rename ~/name-squatter-rename 1a1Tx4t… <named list>  
+#>  5 name-squatter-mv     ~/name-squatter-mv     1y2L44_… <named list>  
+#>  6 name-squatter-upload ~/name-squatter-upload 1l853e8… <named list>  
+#>  7 name-squatter-rename ~/name-squatter-rename 1n6Fk5L… <named list>  
+#>  8 name-squatter-mv     ~/name-squatter-mv     1CEWx7Q… <named list>  
+#>  9 name-squatter-upload ~/name-squatter-upload 1FhnCEb… <named list>  
+#> 10 name-squatter-rename ~/name-squatter-rename 1pPZ9tZ… <named list>  
 drive_reveal(files, "permissions")
 #> # A dribble: 10 × 5
 #>    name             shared id       drive_resource permissions_resource
 #>    <chr>            <lgl>  <drv_id> <list>         <list>              
-#>  1 name-squatter-r… FALSE  1a1Tx4t… <named list>   <named list [2]>    
-#>  2 name-squatter-mv FALSE  1y2L44_… <named list>   <named list [2]>    
-#>  3 name-squatter-u… FALSE  1l853e8… <named list>   <named list [2]>    
-#>  4 name-squatter-r… FALSE  1n6Fk5L… <named list>   <named list [2]>    
-#>  5 name-squatter-mv FALSE  1CEWx7Q… <named list>   <named list [2]>    
-#>  6 name-squatter-u… FALSE  1FhnCEb… <named list>   <named list [2]>    
-#>  7 name-squatter-r… FALSE  1pPZ9tZ… <named list>   <named list [2]>    
-#>  8 name-squatter-mv FALSE  1iUrL7D… <named list>   <named list [2]>    
-#>  9 name-squatter-u… FALSE  1T4OR0K… <named list>   <named list [2]>    
-#> 10 name-squatter-r… FALSE  1EGebxL… <named list>   <named list [2]>    
+#>  1 name-squatter-r… FALSE  1G3tmti… <named list>   <named list [2]>    
+#>  2 name-squatter-mv FALSE  1zoWnUt… <named list>   <named list [2]>    
+#>  3 name-squatter-u… FALSE  1GVSUXU… <named list>   <named list [2]>    
+#>  4 name-squatter-r… FALSE  1a1Tx4t… <named list>   <named list [2]>    
+#>  5 name-squatter-mv FALSE  1y2L44_… <named list>   <named list [2]>    
+#>  6 name-squatter-u… FALSE  1l853e8… <named list>   <named list [2]>    
+#>  7 name-squatter-r… FALSE  1n6Fk5L… <named list>   <named list [2]>    
+#>  8 name-squatter-mv FALSE  1CEWx7Q… <named list>   <named list [2]>    
+#>  9 name-squatter-u… FALSE  1FhnCEb… <named list>   <named list [2]>    
+#> 10 name-squatter-r… FALSE  1pPZ9tZ… <named list>   <named list [2]>    
 drive_reveal(files, "published")
 #> # A dribble: 10 × 5
 #>    name             published id       drive_resource revision_resource
 #>    <chr>            <lgl>     <drv_id> <list>         <list>           
-#>  1 name-squatter-r… FALSE     1a1Tx4t… <named list>   <named list [9]> 
-#>  2 name-squatter-mv FALSE     1y2L44_… <named list>   <named list [9]> 
-#>  3 name-squatter-u… FALSE     1l853e8… <named list>   <named list [9]> 
-#>  4 name-squatter-r… FALSE     1n6Fk5L… <named list>   <named list [9]> 
-#>  5 name-squatter-mv FALSE     1CEWx7Q… <named list>   <named list [9]> 
-#>  6 name-squatter-u… FALSE     1FhnCEb… <named list>   <named list [9]> 
-#>  7 name-squatter-r… FALSE     1pPZ9tZ… <named list>   <named list [9]> 
-#>  8 name-squatter-mv FALSE     1iUrL7D… <named list>   <named list [9]> 
-#>  9 name-squatter-u… FALSE     1T4OR0K… <named list>   <named list [9]> 
-#> 10 name-squatter-r… FALSE     1EGebxL… <named list>   <named list [9]> 
+#>  1 name-squatter-r… FALSE     1G3tmti… <named list>   <named list [9]> 
+#>  2 name-squatter-mv FALSE     1zoWnUt… <named list>   <named list [9]> 
+#>  3 name-squatter-u… FALSE     1GVSUXU… <named list>   <named list [9]> 
+#>  4 name-squatter-r… FALSE     1a1Tx4t… <named list>   <named list [9]> 
+#>  5 name-squatter-mv FALSE     1y2L44_… <named list>   <named list [9]> 
+#>  6 name-squatter-u… FALSE     1l853e8… <named list>   <named list [9]> 
+#>  7 name-squatter-r… FALSE     1n6Fk5L… <named list>   <named list [9]> 
+#>  8 name-squatter-mv FALSE     1CEWx7Q… <named list>   <named list [9]> 
+#>  9 name-squatter-u… FALSE     1FhnCEb… <named list>   <named list [9]> 
+#> 10 name-squatter-r… FALSE     1pPZ9tZ… <named list>   <named list [9]> 
 
 # a "special" case of digging info out of `drive_resource`, then processing
 # a bit
@@ -208,172 +208,172 @@ drive_reveal(files, "parent")
 #> # A dribble: 10 × 4
 #>    name                 id_parent           id       drive_resource   
 #>    <chr>                <drv_id>            <drv_id> <list>           
-#>  1 name-squatter-rename 0AO_RMaBzcP63Uk9PVA 1a1Tx4t… <named list [42]>
-#>  2 name-squatter-mv     0AO_RMaBzcP63Uk9PVA 1y2L44_… <named list [42]>
-#>  3 name-squatter-upload 0AO_RMaBzcP63Uk9PVA 1l853e8… <named list [42]>
-#>  4 name-squatter-rename 0AO_RMaBzcP63Uk9PVA 1n6Fk5L… <named list [42]>
-#>  5 name-squatter-mv     0AO_RMaBzcP63Uk9PVA 1CEWx7Q… <named list [42]>
-#>  6 name-squatter-upload 0AO_RMaBzcP63Uk9PVA 1FhnCEb… <named list [42]>
-#>  7 name-squatter-rename 0AO_RMaBzcP63Uk9PVA 1pPZ9tZ… <named list [42]>
-#>  8 name-squatter-mv     0AO_RMaBzcP63Uk9PVA 1iUrL7D… <named list [42]>
-#>  9 name-squatter-upload 0AO_RMaBzcP63Uk9PVA 1T4OR0K… <named list [42]>
-#> 10 name-squatter-rename 0AO_RMaBzcP63Uk9PVA 1EGebxL… <named list [42]>
+#>  1 name-squatter-rename 0AO_RMaBzcP63Uk9PVA 1G3tmti… <named list [42]>
+#>  2 name-squatter-mv     0AO_RMaBzcP63Uk9PVA 1zoWnUt… <named list [42]>
+#>  3 name-squatter-upload 0AO_RMaBzcP63Uk9PVA 1GVSUXU… <named list [42]>
+#>  4 name-squatter-rename 0AO_RMaBzcP63Uk9PVA 1a1Tx4t… <named list [42]>
+#>  5 name-squatter-mv     0AO_RMaBzcP63Uk9PVA 1y2L44_… <named list [42]>
+#>  6 name-squatter-upload 0AO_RMaBzcP63Uk9PVA 1l853e8… <named list [42]>
+#>  7 name-squatter-rename 0AO_RMaBzcP63Uk9PVA 1n6Fk5L… <named list [42]>
+#>  8 name-squatter-mv     0AO_RMaBzcP63Uk9PVA 1CEWx7Q… <named list [42]>
+#>  9 name-squatter-upload 0AO_RMaBzcP63Uk9PVA 1FhnCEb… <named list [42]>
+#> 10 name-squatter-rename 0AO_RMaBzcP63Uk9PVA 1pPZ9tZ… <named list [42]>
 
 # the "simple" cases of digging info out of `drive_resource`
 drive_reveal(files, "trashed")
 #> # A dribble: 10 × 4
 #>    name                 trashed id       drive_resource   
 #>    <chr>                <lgl>   <drv_id> <list>           
-#>  1 name-squatter-rename TRUE    1a1Tx4t… <named list [42]>
-#>  2 name-squatter-mv     TRUE    1y2L44_… <named list [42]>
-#>  3 name-squatter-upload TRUE    1l853e8… <named list [42]>
-#>  4 name-squatter-rename TRUE    1n6Fk5L… <named list [42]>
-#>  5 name-squatter-mv     TRUE    1CEWx7Q… <named list [42]>
-#>  6 name-squatter-upload TRUE    1FhnCEb… <named list [42]>
-#>  7 name-squatter-rename TRUE    1pPZ9tZ… <named list [42]>
-#>  8 name-squatter-mv     TRUE    1iUrL7D… <named list [42]>
-#>  9 name-squatter-upload TRUE    1T4OR0K… <named list [42]>
-#> 10 name-squatter-rename TRUE    1EGebxL… <named list [42]>
+#>  1 name-squatter-rename TRUE    1G3tmti… <named list [42]>
+#>  2 name-squatter-mv     TRUE    1zoWnUt… <named list [42]>
+#>  3 name-squatter-upload TRUE    1GVSUXU… <named list [42]>
+#>  4 name-squatter-rename TRUE    1a1Tx4t… <named list [42]>
+#>  5 name-squatter-mv     TRUE    1y2L44_… <named list [42]>
+#>  6 name-squatter-upload TRUE    1l853e8… <named list [42]>
+#>  7 name-squatter-rename TRUE    1n6Fk5L… <named list [42]>
+#>  8 name-squatter-mv     TRUE    1CEWx7Q… <named list [42]>
+#>  9 name-squatter-upload TRUE    1FhnCEb… <named list [42]>
+#> 10 name-squatter-rename TRUE    1pPZ9tZ… <named list [42]>
 drive_reveal(files, "mime_type")
 #> # A dribble: 10 × 4
 #>    name                 mime_type               id       drive_resource
 #>    <chr>                <chr>                   <drv_id> <list>        
-#>  1 name-squatter-rename application/octet-stre… 1a1Tx4t… <named list>  
-#>  2 name-squatter-mv     application/octet-stre… 1y2L44_… <named list>  
-#>  3 name-squatter-upload application/octet-stre… 1l853e8… <named list>  
-#>  4 name-squatter-rename application/octet-stre… 1n6Fk5L… <named list>  
-#>  5 name-squatter-mv     application/octet-stre… 1CEWx7Q… <named list>  
-#>  6 name-squatter-upload application/octet-stre… 1FhnCEb… <named list>  
-#>  7 name-squatter-rename application/octet-stre… 1pPZ9tZ… <named list>  
-#>  8 name-squatter-mv     application/octet-stre… 1iUrL7D… <named list>  
-#>  9 name-squatter-upload application/octet-stre… 1T4OR0K… <named list>  
-#> 10 name-squatter-rename application/octet-stre… 1EGebxL… <named list>  
+#>  1 name-squatter-rename application/octet-stre… 1G3tmti… <named list>  
+#>  2 name-squatter-mv     application/octet-stre… 1zoWnUt… <named list>  
+#>  3 name-squatter-upload application/octet-stre… 1GVSUXU… <named list>  
+#>  4 name-squatter-rename application/octet-stre… 1a1Tx4t… <named list>  
+#>  5 name-squatter-mv     application/octet-stre… 1y2L44_… <named list>  
+#>  6 name-squatter-upload application/octet-stre… 1l853e8… <named list>  
+#>  7 name-squatter-rename application/octet-stre… 1n6Fk5L… <named list>  
+#>  8 name-squatter-mv     application/octet-stre… 1CEWx7Q… <named list>  
+#>  9 name-squatter-upload application/octet-stre… 1FhnCEb… <named list>  
+#> 10 name-squatter-rename application/octet-stre… 1pPZ9tZ… <named list>  
 drive_reveal(files, "starred")
 #> # A dribble: 10 × 4
 #>    name                 starred id       drive_resource   
 #>    <chr>                <lgl>   <drv_id> <list>           
-#>  1 name-squatter-rename FALSE   1a1Tx4t… <named list [42]>
-#>  2 name-squatter-mv     FALSE   1y2L44_… <named list [42]>
-#>  3 name-squatter-upload FALSE   1l853e8… <named list [42]>
-#>  4 name-squatter-rename FALSE   1n6Fk5L… <named list [42]>
-#>  5 name-squatter-mv     FALSE   1CEWx7Q… <named list [42]>
-#>  6 name-squatter-upload FALSE   1FhnCEb… <named list [42]>
-#>  7 name-squatter-rename FALSE   1pPZ9tZ… <named list [42]>
-#>  8 name-squatter-mv     FALSE   1iUrL7D… <named list [42]>
-#>  9 name-squatter-upload FALSE   1T4OR0K… <named list [42]>
-#> 10 name-squatter-rename FALSE   1EGebxL… <named list [42]>
+#>  1 name-squatter-rename FALSE   1G3tmti… <named list [42]>
+#>  2 name-squatter-mv     FALSE   1zoWnUt… <named list [42]>
+#>  3 name-squatter-upload FALSE   1GVSUXU… <named list [42]>
+#>  4 name-squatter-rename FALSE   1a1Tx4t… <named list [42]>
+#>  5 name-squatter-mv     FALSE   1y2L44_… <named list [42]>
+#>  6 name-squatter-upload FALSE   1l853e8… <named list [42]>
+#>  7 name-squatter-rename FALSE   1n6Fk5L… <named list [42]>
+#>  8 name-squatter-mv     FALSE   1CEWx7Q… <named list [42]>
+#>  9 name-squatter-upload FALSE   1FhnCEb… <named list [42]>
+#> 10 name-squatter-rename FALSE   1pPZ9tZ… <named list [42]>
 drive_reveal(files, "description")
 #> # A dribble: 10 × 4
 #>    name                 description id       drive_resource   
 #>    <chr>                <list>      <drv_id> <list>           
-#>  1 name-squatter-rename <NULL>      1a1Tx4t… <named list [42]>
-#>  2 name-squatter-mv     <NULL>      1y2L44_… <named list [42]>
-#>  3 name-squatter-upload <NULL>      1l853e8… <named list [42]>
-#>  4 name-squatter-rename <NULL>      1n6Fk5L… <named list [42]>
-#>  5 name-squatter-mv     <NULL>      1CEWx7Q… <named list [42]>
-#>  6 name-squatter-upload <NULL>      1FhnCEb… <named list [42]>
-#>  7 name-squatter-rename <NULL>      1pPZ9tZ… <named list [42]>
-#>  8 name-squatter-mv     <NULL>      1iUrL7D… <named list [42]>
-#>  9 name-squatter-upload <NULL>      1T4OR0K… <named list [42]>
-#> 10 name-squatter-rename <NULL>      1EGebxL… <named list [42]>
+#>  1 name-squatter-rename <NULL>      1G3tmti… <named list [42]>
+#>  2 name-squatter-mv     <NULL>      1zoWnUt… <named list [42]>
+#>  3 name-squatter-upload <NULL>      1GVSUXU… <named list [42]>
+#>  4 name-squatter-rename <NULL>      1a1Tx4t… <named list [42]>
+#>  5 name-squatter-mv     <NULL>      1y2L44_… <named list [42]>
+#>  6 name-squatter-upload <NULL>      1l853e8… <named list [42]>
+#>  7 name-squatter-rename <NULL>      1n6Fk5L… <named list [42]>
+#>  8 name-squatter-mv     <NULL>      1CEWx7Q… <named list [42]>
+#>  9 name-squatter-upload <NULL>      1FhnCEb… <named list [42]>
+#> 10 name-squatter-rename <NULL>      1pPZ9tZ… <named list [42]>
 drive_reveal(files, "version")
 #> # A dribble: 10 × 4
 #>    name                 version id       drive_resource   
 #>    <chr>                <chr>   <drv_id> <list>           
-#>  1 name-squatter-rename 3       1a1Tx4t… <named list [42]>
-#>  2 name-squatter-mv     3       1y2L44_… <named list [42]>
-#>  3 name-squatter-upload 3       1l853e8… <named list [42]>
-#>  4 name-squatter-rename 3       1n6Fk5L… <named list [42]>
-#>  5 name-squatter-mv     3       1CEWx7Q… <named list [42]>
-#>  6 name-squatter-upload 3       1FhnCEb… <named list [42]>
-#>  7 name-squatter-rename 3       1pPZ9tZ… <named list [42]>
-#>  8 name-squatter-mv     3       1iUrL7D… <named list [42]>
-#>  9 name-squatter-upload 3       1T4OR0K… <named list [42]>
-#> 10 name-squatter-rename 3       1EGebxL… <named list [42]>
+#>  1 name-squatter-rename 3       1G3tmti… <named list [42]>
+#>  2 name-squatter-mv     3       1zoWnUt… <named list [42]>
+#>  3 name-squatter-upload 3       1GVSUXU… <named list [42]>
+#>  4 name-squatter-rename 3       1a1Tx4t… <named list [42]>
+#>  5 name-squatter-mv     3       1y2L44_… <named list [42]>
+#>  6 name-squatter-upload 3       1l853e8… <named list [42]>
+#>  7 name-squatter-rename 3       1n6Fk5L… <named list [42]>
+#>  8 name-squatter-mv     3       1CEWx7Q… <named list [42]>
+#>  9 name-squatter-upload 3       1FhnCEb… <named list [42]>
+#> 10 name-squatter-rename 3       1pPZ9tZ… <named list [42]>
 drive_reveal(files, "web_view_link")
 #> # A dribble: 10 × 4
 #>    name                 web_view_link           id       drive_resource
 #>    <chr>                <chr>                   <drv_id> <list>        
-#>  1 name-squatter-rename https://drive.google.c… 1a1Tx4t… <named list>  
-#>  2 name-squatter-mv     https://drive.google.c… 1y2L44_… <named list>  
-#>  3 name-squatter-upload https://drive.google.c… 1l853e8… <named list>  
-#>  4 name-squatter-rename https://drive.google.c… 1n6Fk5L… <named list>  
-#>  5 name-squatter-mv     https://drive.google.c… 1CEWx7Q… <named list>  
-#>  6 name-squatter-upload https://drive.google.c… 1FhnCEb… <named list>  
-#>  7 name-squatter-rename https://drive.google.c… 1pPZ9tZ… <named list>  
-#>  8 name-squatter-mv     https://drive.google.c… 1iUrL7D… <named list>  
-#>  9 name-squatter-upload https://drive.google.c… 1T4OR0K… <named list>  
-#> 10 name-squatter-rename https://drive.google.c… 1EGebxL… <named list>  
+#>  1 name-squatter-rename https://drive.google.c… 1G3tmti… <named list>  
+#>  2 name-squatter-mv     https://drive.google.c… 1zoWnUt… <named list>  
+#>  3 name-squatter-upload https://drive.google.c… 1GVSUXU… <named list>  
+#>  4 name-squatter-rename https://drive.google.c… 1a1Tx4t… <named list>  
+#>  5 name-squatter-mv     https://drive.google.c… 1y2L44_… <named list>  
+#>  6 name-squatter-upload https://drive.google.c… 1l853e8… <named list>  
+#>  7 name-squatter-rename https://drive.google.c… 1n6Fk5L… <named list>  
+#>  8 name-squatter-mv     https://drive.google.c… 1CEWx7Q… <named list>  
+#>  9 name-squatter-upload https://drive.google.c… 1FhnCEb… <named list>  
+#> 10 name-squatter-rename https://drive.google.c… 1pPZ9tZ… <named list>  
 drive_reveal(files, "modified_time")
 #> # A dribble: 10 × 4
 #>    name                 modified_time       id       drive_resource   
 #>    <chr>                <dttm>              <drv_id> <list>           
-#>  1 name-squatter-rename 2026-11-28 21:16:09 1a1Tx4t… <named list [42]>
-#>  2 name-squatter-mv     2026-11-28 21:15:47 1y2L44_… <named list [42]>
-#>  3 name-squatter-upload 2026-11-27 22:18:16 1l853e8… <named list [42]>
-#>  4 name-squatter-rename 2026-11-27 22:17:37 1n6Fk5L… <named list [42]>
-#>  5 name-squatter-mv     2026-11-27 22:17:20 1CEWx7Q… <named list [42]>
-#>  6 name-squatter-upload 2026-11-26 22:34:41 1FhnCEb… <named list [42]>
-#>  7 name-squatter-rename 2026-11-26 22:33:47 1pPZ9tZ… <named list [42]>
-#>  8 name-squatter-mv     2026-11-26 22:33:24 1iUrL7D… <named list [42]>
-#>  9 name-squatter-upload 2026-11-25 22:43:53 1T4OR0K… <named list [42]>
-#> 10 name-squatter-rename 2026-11-25 22:43:16 1EGebxL… <named list [42]>
+#>  1 name-squatter-rename 2026-11-29 21:28:16 1G3tmti… <named list [42]>
+#>  2 name-squatter-mv     2026-11-29 21:27:59 1zoWnUt… <named list [42]>
+#>  3 name-squatter-upload 2026-11-28 21:17:00 1GVSUXU… <named list [42]>
+#>  4 name-squatter-rename 2026-11-28 21:16:09 1a1Tx4t… <named list [42]>
+#>  5 name-squatter-mv     2026-11-28 21:15:47 1y2L44_… <named list [42]>
+#>  6 name-squatter-upload 2026-11-27 22:18:16 1l853e8… <named list [42]>
+#>  7 name-squatter-rename 2026-11-27 22:17:37 1n6Fk5L… <named list [42]>
+#>  8 name-squatter-mv     2026-11-27 22:17:20 1CEWx7Q… <named list [42]>
+#>  9 name-squatter-upload 2026-11-26 22:34:41 1FhnCEb… <named list [42]>
+#> 10 name-squatter-rename 2026-11-26 22:33:47 1pPZ9tZ… <named list [42]>
 drive_reveal(files, "created_time")
 #> # A dribble: 10 × 4
 #>    name                 created_time        id       drive_resource   
 #>    <chr>                <dttm>              <drv_id> <list>           
-#>  1 name-squatter-rename 2026-11-28 21:16:09 1a1Tx4t… <named list [42]>
-#>  2 name-squatter-mv     2026-11-28 21:15:47 1y2L44_… <named list [42]>
-#>  3 name-squatter-upload 2026-11-27 22:18:16 1l853e8… <named list [42]>
-#>  4 name-squatter-rename 2026-11-27 22:17:37 1n6Fk5L… <named list [42]>
-#>  5 name-squatter-mv     2026-11-27 22:17:20 1CEWx7Q… <named list [42]>
-#>  6 name-squatter-upload 2026-11-26 22:34:41 1FhnCEb… <named list [42]>
-#>  7 name-squatter-rename 2026-11-26 22:33:47 1pPZ9tZ… <named list [42]>
-#>  8 name-squatter-mv     2026-11-26 22:33:24 1iUrL7D… <named list [42]>
-#>  9 name-squatter-upload 2026-11-25 22:43:53 1T4OR0K… <named list [42]>
-#> 10 name-squatter-rename 2026-11-25 22:43:16 1EGebxL… <named list [42]>
+#>  1 name-squatter-rename 2026-11-29 21:28:16 1G3tmti… <named list [42]>
+#>  2 name-squatter-mv     2026-11-29 21:27:59 1zoWnUt… <named list [42]>
+#>  3 name-squatter-upload 2026-11-28 21:17:00 1GVSUXU… <named list [42]>
+#>  4 name-squatter-rename 2026-11-28 21:16:09 1a1Tx4t… <named list [42]>
+#>  5 name-squatter-mv     2026-11-28 21:15:47 1y2L44_… <named list [42]>
+#>  6 name-squatter-upload 2026-11-27 22:18:16 1l853e8… <named list [42]>
+#>  7 name-squatter-rename 2026-11-27 22:17:37 1n6Fk5L… <named list [42]>
+#>  8 name-squatter-mv     2026-11-27 22:17:20 1CEWx7Q… <named list [42]>
+#>  9 name-squatter-upload 2026-11-26 22:34:41 1FhnCEb… <named list [42]>
+#> 10 name-squatter-rename 2026-11-26 22:33:47 1pPZ9tZ… <named list [42]>
 drive_reveal(files, "owned_by_me")
 #> # A dribble: 10 × 4
 #>    name                 owned_by_me id       drive_resource   
 #>    <chr>                <lgl>       <drv_id> <list>           
-#>  1 name-squatter-rename TRUE        1a1Tx4t… <named list [42]>
-#>  2 name-squatter-mv     TRUE        1y2L44_… <named list [42]>
-#>  3 name-squatter-upload TRUE        1l853e8… <named list [42]>
-#>  4 name-squatter-rename TRUE        1n6Fk5L… <named list [42]>
-#>  5 name-squatter-mv     TRUE        1CEWx7Q… <named list [42]>
-#>  6 name-squatter-upload TRUE        1FhnCEb… <named list [42]>
-#>  7 name-squatter-rename TRUE        1pPZ9tZ… <named list [42]>
-#>  8 name-squatter-mv     TRUE        1iUrL7D… <named list [42]>
-#>  9 name-squatter-upload TRUE        1T4OR0K… <named list [42]>
-#> 10 name-squatter-rename TRUE        1EGebxL… <named list [42]>
+#>  1 name-squatter-rename TRUE        1G3tmti… <named list [42]>
+#>  2 name-squatter-mv     TRUE        1zoWnUt… <named list [42]>
+#>  3 name-squatter-upload TRUE        1GVSUXU… <named list [42]>
+#>  4 name-squatter-rename TRUE        1a1Tx4t… <named list [42]>
+#>  5 name-squatter-mv     TRUE        1y2L44_… <named list [42]>
+#>  6 name-squatter-upload TRUE        1l853e8… <named list [42]>
+#>  7 name-squatter-rename TRUE        1n6Fk5L… <named list [42]>
+#>  8 name-squatter-mv     TRUE        1CEWx7Q… <named list [42]>
+#>  9 name-squatter-upload TRUE        1FhnCEb… <named list [42]>
+#> 10 name-squatter-rename TRUE        1pPZ9tZ… <named list [42]>
 drive_reveal(files, "size")
 #> # A dribble: 10 × 4
 #>    name                 size  id       drive_resource   
 #>    <chr>                <chr> <drv_id> <list>           
-#>  1 name-squatter-rename 0     1a1Tx4t… <named list [42]>
-#>  2 name-squatter-mv     0     1y2L44_… <named list [42]>
-#>  3 name-squatter-upload 0     1l853e8… <named list [42]>
-#>  4 name-squatter-rename 0     1n6Fk5L… <named list [42]>
-#>  5 name-squatter-mv     0     1CEWx7Q… <named list [42]>
-#>  6 name-squatter-upload 0     1FhnCEb… <named list [42]>
-#>  7 name-squatter-rename 0     1pPZ9tZ… <named list [42]>
-#>  8 name-squatter-mv     0     1iUrL7D… <named list [42]>
-#>  9 name-squatter-upload 0     1T4OR0K… <named list [42]>
-#> 10 name-squatter-rename 0     1EGebxL… <named list [42]>
+#>  1 name-squatter-rename 0     1G3tmti… <named list [42]>
+#>  2 name-squatter-mv     0     1zoWnUt… <named list [42]>
+#>  3 name-squatter-upload 0     1GVSUXU… <named list [42]>
+#>  4 name-squatter-rename 0     1a1Tx4t… <named list [42]>
+#>  5 name-squatter-mv     0     1y2L44_… <named list [42]>
+#>  6 name-squatter-upload 0     1l853e8… <named list [42]>
+#>  7 name-squatter-rename 0     1n6Fk5L… <named list [42]>
+#>  8 name-squatter-mv     0     1CEWx7Q… <named list [42]>
+#>  9 name-squatter-upload 0     1FhnCEb… <named list [42]>
+#> 10 name-squatter-rename 0     1pPZ9tZ… <named list [42]>
 drive_reveal(files, "quota_bytes_used")
 #> # A dribble: 10 × 4
 #>    name                 quota_bytes_used id       drive_resource   
 #>    <chr>                <chr>            <drv_id> <list>           
-#>  1 name-squatter-rename 0                1a1Tx4t… <named list [42]>
-#>  2 name-squatter-mv     0                1y2L44_… <named list [42]>
-#>  3 name-squatter-upload 0                1l853e8… <named list [42]>
-#>  4 name-squatter-rename 0                1n6Fk5L… <named list [42]>
-#>  5 name-squatter-mv     0                1CEWx7Q… <named list [42]>
-#>  6 name-squatter-upload 0                1FhnCEb… <named list [42]>
-#>  7 name-squatter-rename 0                1pPZ9tZ… <named list [42]>
-#>  8 name-squatter-mv     0                1iUrL7D… <named list [42]>
-#>  9 name-squatter-upload 0                1T4OR0K… <named list [42]>
-#> 10 name-squatter-rename 0                1EGebxL… <named list [42]>
+#>  1 name-squatter-rename 0                1G3tmti… <named list [42]>
+#>  2 name-squatter-mv     0                1zoWnUt… <named list [42]>
+#>  3 name-squatter-upload 0                1GVSUXU… <named list [42]>
+#>  4 name-squatter-rename 0                1a1Tx4t… <named list [42]>
+#>  5 name-squatter-mv     0                1y2L44_… <named list [42]>
+#>  6 name-squatter-upload 0                1l853e8… <named list [42]>
+#>  7 name-squatter-rename 0                1n6Fk5L… <named list [42]>
+#>  8 name-squatter-mv     0                1CEWx7Q… <named list [42]>
+#>  9 name-squatter-upload 0                1FhnCEb… <named list [42]>
+#> 10 name-squatter-rename 0                1pPZ9tZ… <named list [42]>
 
 # 'root' is a special file id that represents your My Drive root folder
 drive_get(id = "root") |>
