@@ -57,13 +57,13 @@ file <- drive_example_remote("chicken_sheet") |>
 #> • chicken_sheet <id: 1SeFXkr3XdzPSuWauzPdN-XnaryOYmZ7sFiUF5t-wSVU>
 #> Copied to file:
 #> • Copy of chicken_sheet
-#>   <id: 1p4WNccgE0FMCAOInQ7nbPVfSLGguL10LdWfoK5ZY45s>
+#>   <id: 1ifS7v_OrSj0dbqAR6kTM76apZxfL-DIONkWQZznNc4o>
 
 # Publish file
 file <- drive_publish(file)
 #> File now published:
 #> • Copy of chicken_sheet
-#>   <id: 1p4WNccgE0FMCAOInQ7nbPVfSLGguL10LdWfoK5ZY45s>
+#>   <id: 1ifS7v_OrSj0dbqAR6kTM76apZxfL-DIONkWQZznNc4o>
 file$published
 #> [1] TRUE
 
@@ -71,7 +71,7 @@ file$published
 file <- drive_unpublish(file)
 #> File now NOT published:
 #> • Copy of chicken_sheet
-#>   <id: 1p4WNccgE0FMCAOInQ7nbPVfSLGguL10LdWfoK5ZY45s>
+#>   <id: 1ifS7v_OrSj0dbqAR6kTM76apZxfL-DIONkWQZznNc4o>
 file$published
 #> [1] FALSE
 
@@ -79,5 +79,5 @@ file$published
 drive_rm(file)
 #> File deleted:
 #> • Copy of chicken_sheet
-#>   <id: 1p4WNccgE0FMCAOInQ7nbPVfSLGguL10LdWfoK5ZY45s>
+#>   <id: 1ifS7v_OrSj0dbqAR6kTM76apZxfL-DIONkWQZznNc4o>
 ```
