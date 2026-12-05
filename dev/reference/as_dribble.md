@@ -66,12 +66,12 @@ as_dribble(x, ...)
 # create some files for us to re-discover by name or filepath
 alfa <- drive_create("alfa", type = "folder")
 #> Created Drive file:
-#> • alfa <id: 1MVK4T9nBvLDWxf_UBd22d4oASUKGw-Z->
+#> • alfa <id: 13d2Rwi4chz273MZTtl2LWuWgvKeitsSu>
 #> With MIME type:
 #> • application/vnd.google-apps.folder
 bravo <- drive_create("bravo", path = alfa)
 #> Created Drive file:
-#> • bravo <id: 1R6lBOFO4ZUe00i9oWjySpPEhcP_8Y42v>
+#> • bravo <id: 1RBPL_6gJtX9XFaaiFvnSx4VpxOP_wjpz>
 #> With MIME type:
 #> • application/octet-stream
 
@@ -80,23 +80,23 @@ as_dribble("alfa")
 #> # A dribble: 1 × 4
 #>   name  path  id                                drive_resource   
 #>   <chr> <chr> <drv_id>                          <list>           
-#> 1 alfa  alfa/ 1MVK4T9nBvLDWxf_UBd22d4oASUKGw-Z- <named list [36]>
+#> 1 alfa  alfa/ 13d2Rwi4chz273MZTtl2LWuWgvKeitsSu <named list [36]>
 as_dribble("bravo")
 #> # A dribble: 1 × 4
 #>   name  path  id                                drive_resource   
 #>   <chr> <chr> <drv_id>                          <list>           
-#> 1 bravo bravo 1R6lBOFO4ZUe00i9oWjySpPEhcP_8Y42v <named list [42]>
+#> 1 bravo bravo 1RBPL_6gJtX9XFaaiFvnSx4VpxOP_wjpz <named list [42]>
 as_dribble("alfa/bravo")
 #> # A dribble: 1 × 4
 #>   name  path       id                                drive_resource   
 #>   <chr> <chr>      <drv_id>                          <list>           
-#> 1 bravo alfa/bravo 1R6lBOFO4ZUe00i9oWjySpPEhcP_8Y42v <named list [42]>
+#> 1 bravo alfa/bravo 1RBPL_6gJtX9XFaaiFvnSx4VpxOP_wjpz <named list [42]>
 as_dribble(c("alfa", "alfa/bravo"))
 #> # A dribble: 2 × 4
 #>   name  path         id                                drive_resource
 #>   <chr> <chr>        <drv_id>                          <list>        
-#> 1 alfa  ~/alfa/      1MVK4T9nBvLDWxf_UBd22d4oASUKGw-Z- <named list>  
-#> 2 bravo ~/alfa/bravo 1R6lBOFO4ZUe00i9oWjySpPEhcP_8Y42v <named list>  
+#> 1 alfa  ~/alfa/      13d2Rwi4chz273MZTtl2LWuWgvKeitsSu <named list>  
+#> 2 bravo ~/alfa/bravo 1RBPL_6gJtX9XFaaiFvnSx4VpxOP_wjpz <named list>  
 
 # specify the file id (substitute a real file id of your own!)
 # as_dribble(as_id("0B0Gh-SuuA2nTOGZVTXZTREgwZ2M"))
@@ -104,5 +104,5 @@ as_dribble(c("alfa", "alfa/bravo"))
 # Clean up
 drive_find("alfa") |> drive_rm()
 #> File deleted:
-#> • alfa <id: 1MVK4T9nBvLDWxf_UBd22d4oASUKGw-Z->
+#> • alfa <id: 13d2Rwi4chz273MZTtl2LWuWgvKeitsSu>
 ```
