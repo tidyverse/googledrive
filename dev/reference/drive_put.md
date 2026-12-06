@@ -93,9 +93,9 @@ writeLines(c("beginning", "middle"), local_file)
 file <- drive_put(local_file)
 #> ℹ No pre-existing Drive file at this path. Calling `drive_upload()`.
 #> Local file:
-#> • /tmp/Rtmp8oX8yd/drive_put_1f087f47b597.txt
+#> • /tmp/Rtmp9OH5Iz/drive_put_1ca673f94afb.txt
 #> Uploaded into Drive file:
-#> • drive_put_1f087f47b597.txt <id: 13S1_UadibgSygqp8DogYrEknOnR171Do>
+#> • drive_put_1ca673f94afb.txt <id: 1zHoblVPpMBel4OcLCwF9HlAzvxrYJkku>
 #> With MIME type:
 #> • text/plain
 
@@ -106,12 +106,12 @@ cat("end", file = local_file, sep = "\n", append = TRUE)
 file <- drive_put(local_file)
 #> ℹ A Drive file already exists at this path. Calling `drive_update()`.
 #> File updated:
-#> • drive_put_1f087f47b597.txt <id: 13S1_UadibgSygqp8DogYrEknOnR171Do>
+#> • drive_put_1ca673f94afb.txt <id: 1zHoblVPpMBel4OcLCwF9HlAzvxrYJkku>
 
 # create a second file at this filepath
 file2 <- drive_create(basename(local_file))
 #> Created Drive file:
-#> • drive_put_1f087f47b597.txt <id: 1yxeU04vF4P3M4Ln5GdEgitRDLNq2fJS->
+#> • drive_put_1ca673f94afb.txt <id: 12BSwwXN0elPObuVl8PsRS9DDsxBCr_zR>
 #> With MIME type:
 #> • text/plain
 
@@ -119,13 +119,13 @@ file2 <- drive_create(basename(local_file))
 drive_put(local_file)
 #> Error in drive_put(local_file): Multiple items already exist on Drive at the target filepath.
 #> Unclear what `drive_put()` should do. Exiting.
-#> • drive_put_1f087f47b597.txt <id: 1yxeU04vF4P3M4Ln5GdEgitRDLNq2fJS->
-#> • drive_put_1f087f47b597.txt <id: 13S1_UadibgSygqp8DogYrEknOnR171Do>
+#> • drive_put_1ca673f94afb.txt <id: 12BSwwXN0elPObuVl8PsRS9DDsxBCr_zR>
+#> • drive_put_1ca673f94afb.txt <id: 1zHoblVPpMBel4OcLCwF9HlAzvxrYJkku>
 
 # Clean up
 drive_find("drive_put_.+[.]txt") |> drive_rm()
 #> Files deleted:
-#> • drive_put_1f087f47b597.txt <id: 1yxeU04vF4P3M4Ln5GdEgitRDLNq2fJS->
-#> • drive_put_1f087f47b597.txt <id: 13S1_UadibgSygqp8DogYrEknOnR171Do>
+#> • drive_put_1ca673f94afb.txt <id: 12BSwwXN0elPObuVl8PsRS9DDsxBCr_zR>
+#> • drive_put_1ca673f94afb.txt <id: 1zHoblVPpMBel4OcLCwF9HlAzvxrYJkku>
 unlink(local_file)
 ```
