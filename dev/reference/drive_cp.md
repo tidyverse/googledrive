@@ -104,7 +104,7 @@ cp1 <- drive_cp(src_file)
 #> Original file:
 #> • chicken.txt <id: 1wOLeWVRkTb6lDmLRiOhg9iKM7DlN762Y>
 #> Copied to file:
-#> • Copy of chicken.txt <id: 10K6RLfTlQPLjNb3kTjUCOSZCHxYv2eTa>
+#> • Copy of chicken.txt <id: 1ue15X_KA-Ks-4FcDKuLsBRUUPh0KElOH>
 
 # Make an explicitly named copy, in a different folder, and star it.
 # The starring is an example of providing metadata via `...`.
@@ -112,7 +112,7 @@ cp1 <- drive_cp(src_file)
 # it just gets passed through to the API.
 folder <- drive_mkdir("drive-cp-folder")
 #> Created Drive file:
-#> • drive-cp-folder <id: 1m8rL5RzrHyFMZxvKjQYrJLuNTe1LuBBr>
+#> • drive-cp-folder <id: 1Tti40GSObCU553NAKCJpAsw2WmIA4N6m>
 #> With MIME type:
 #> • application/vnd.google-apps.folder
 cp2 <- drive_cp(
@@ -125,12 +125,12 @@ cp2 <- drive_cp(
 #> • chicken.txt <id: 1wOLeWVRkTb6lDmLRiOhg9iKM7DlN762Y>
 #> Copied to file:
 #> • drive-cp-folder/chicken-cp.txt
-#>   <id: 1n-IefzfDlnTY5-OHgCCUPshpETdWGkpH>
+#>   <id: 1uTCW0WEN386Gv6cieXm1uZwaynSwxZh->
 drive_reveal(cp2, "starred")
 #> # A dribble: 1 × 4
 #>   name           starred id       drive_resource   
 #>   <chr>          <lgl>   <drv_id> <list>           
-#> 1 chicken-cp.txt TRUE    1n-Iefz… <named list [44]>
+#> 1 chicken-cp.txt TRUE    1uTCW0W… <named list [44]>
 
 # `overwrite = FALSE` errors if file already exists at target filepath
 # THIS WILL ERROR!
@@ -139,19 +139,19 @@ drive_reveal(cp2, "starred")
 # `overwrite = TRUE` moves an existing file to trash, then proceeds
 cp3 <- drive_cp(src_file, name = "Copy of chicken.txt", overwrite = TRUE)
 #> File trashed:
-#> • Copy of chicken.txt <id: 10K6RLfTlQPLjNb3kTjUCOSZCHxYv2eTa>
+#> • Copy of chicken.txt <id: 1ue15X_KA-Ks-4FcDKuLsBRUUPh0KElOH>
 #> Original file:
 #> • chicken.txt <id: 1wOLeWVRkTb6lDmLRiOhg9iKM7DlN762Y>
 #> Copied to file:
-#> • Copy of chicken.txt <id: 1Tw6k9EITBYxbKbTcpEJuMaGev-YTy9jR>
+#> • Copy of chicken.txt <id: 135MEcbQqkCTQq5sWgbOxm7QCc3r2JZy3>
 
 # Delete all of our copies and the new folder!
 drive_rm(cp1, cp2, cp3, folder)
 #> Files deleted:
-#> • Copy of chicken.txt <id: 10K6RLfTlQPLjNb3kTjUCOSZCHxYv2eTa>
-#> • chicken-cp.txt <id: 1n-IefzfDlnTY5-OHgCCUPshpETdWGkpH>
-#> • Copy of chicken.txt <id: 1Tw6k9EITBYxbKbTcpEJuMaGev-YTy9jR>
-#> • drive-cp-folder <id: 1m8rL5RzrHyFMZxvKjQYrJLuNTe1LuBBr>
+#> • Copy of chicken.txt <id: 1ue15X_KA-Ks-4FcDKuLsBRUUPh0KElOH>
+#> • chicken-cp.txt <id: 1uTCW0WEN386Gv6cieXm1uZwaynSwxZh->
+#> • Copy of chicken.txt <id: 135MEcbQqkCTQq5sWgbOxm7QCc3r2JZy3>
+#> • drive-cp-folder <id: 1Tti40GSObCU553NAKCJpAsw2WmIA4N6m>
 
 # Target an official example file that's a csv file
 (csv_file <- drive_example_remote("chicken.csv"))
@@ -170,7 +170,7 @@ chicken_sheet <- drive_cp(
 #> • chicken.csv <id: 1VOh6wWbRfuQLxbLg87o58vxJt95SIiZ7>
 #> Copied to file:
 #> • chicken-sheet-copy
-#>   <id: 1V3bFC0b7jHXSIXYp-uznY68Gz0UPhpOKAzHkMSZ8Bgw>
+#>   <id: 1My4WIMJ7efxyqBaZm_E2F16IEUHHSc-5kMbjYaseSU4>
 # is it really a Google Sheet?
 drive_reveal(chicken_sheet, "mime_type")$mime_type
 #> [1] "application/vnd.google-apps.spreadsheet"
@@ -182,5 +182,5 @@ drive_reveal(chicken_sheet, "mime_type")$mime_type
 drive_rm(chicken_sheet)
 #> File deleted:
 #> • chicken-sheet-copy
-#>   <id: 1V3bFC0b7jHXSIXYp-uznY68Gz0UPhpOKAzHkMSZ8Bgw>
+#>   <id: 1My4WIMJ7efxyqBaZm_E2F16IEUHHSc-5kMbjYaseSU4>
 ```
