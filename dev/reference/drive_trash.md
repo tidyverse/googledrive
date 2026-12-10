@@ -36,50 +36,50 @@ file <- drive_example_remote("chicken.txt") |>
 #> Original file:
 #> • chicken.txt <id: 1wOLeWVRkTb6lDmLRiOhg9iKM7DlN762Y>
 #> Copied to file:
-#> • chicken-trash.txt <id: 1Ie_fOYbXEmDsvwjVLObzse0ALK2Tm0gi>
+#> • chicken-trash.txt <id: 1JOQSuFb6bcGeUxpEnyl8BAelMVsjvLhS>
 drive_trash("chicken-trash.txt")
 #> File trashed:
-#> • chicken-trash.txt <id: 1Ie_fOYbXEmDsvwjVLObzse0ALK2Tm0gi>
+#> • chicken-trash.txt <id: 1JOQSuFb6bcGeUxpEnyl8BAelMVsjvLhS>
 
 # Confirm it's in the trash
 drive_find(trashed = TRUE)
 #> # A dribble: 84 × 3
 #>    name                 id       drive_resource   
 #>    <chr>                <drv_id> <list>           
-#>  1 chicken-trash.txt    1Ie_fOY… <named list [44]>
-#>  2 name-squatter-rename 1bYYKW9… <named list [42]>
-#>  3 name-squatter-mv     1mmRKzj… <named list [42]>
-#>  4 name-squatter-upload 14xF80v… <named list [42]>
-#>  5 name-squatter-rename 1tlu9V0… <named list [42]>
-#>  6 name-squatter-mv     1YUJAtj… <named list [42]>
-#>  7 name-squatter-upload 16s2dn6… <named list [42]>
-#>  8 name-squatter-rename 1PGHX05… <named list [42]>
-#>  9 name-squatter-mv     1UyPqtw… <named list [42]>
-#> 10 name-squatter-upload 1XXtH-h… <named list [42]>
+#>  1 chicken-trash.txt    1JOQSuF… <named list [45]>
+#>  2 name-squatter-rename 1cudKZA… <named list [42]>
+#>  3 name-squatter-mv     10rpFG0… <named list [42]>
+#>  4 name-squatter-upload 1H8aEcg… <named list [42]>
+#>  5 name-squatter-rename 1bYYKW9… <named list [42]>
+#>  6 name-squatter-mv     1mmRKzj… <named list [42]>
+#>  7 name-squatter-upload 14xF80v… <named list [42]>
+#>  8 name-squatter-rename 1tlu9V0… <named list [42]>
+#>  9 name-squatter-mv     1YUJAtj… <named list [42]>
+#> 10 name-squatter-upload 16s2dn6… <named list [42]>
 #> # ℹ 74 more rows
 
 # Remove it from the trash and confirm
 drive_untrash("chicken-trash.txt")
 #> File untrashed:
-#> • chicken-trash.txt <id: 1Ie_fOYbXEmDsvwjVLObzse0ALK2Tm0gi>
+#> • chicken-trash.txt <id: 1JOQSuFb6bcGeUxpEnyl8BAelMVsjvLhS>
 drive_find(trashed = TRUE)
 #> # A dribble: 83 × 3
 #>    name                 id       drive_resource   
 #>    <chr>                <drv_id> <list>           
-#>  1 name-squatter-rename 1bYYKW9… <named list [42]>
-#>  2 name-squatter-mv     1mmRKzj… <named list [42]>
-#>  3 name-squatter-upload 14xF80v… <named list [42]>
-#>  4 name-squatter-rename 1tlu9V0… <named list [42]>
-#>  5 name-squatter-mv     1YUJAtj… <named list [42]>
-#>  6 name-squatter-upload 16s2dn6… <named list [42]>
-#>  7 name-squatter-rename 1PGHX05… <named list [42]>
-#>  8 name-squatter-mv     1UyPqtw… <named list [42]>
-#>  9 name-squatter-upload 1XXtH-h… <named list [42]>
-#> 10 name-squatter-rename 1g0U96H… <named list [42]>
+#>  1 name-squatter-rename 1cudKZA… <named list [42]>
+#>  2 name-squatter-mv     10rpFG0… <named list [42]>
+#>  3 name-squatter-upload 1H8aEcg… <named list [42]>
+#>  4 name-squatter-rename 1bYYKW9… <named list [42]>
+#>  5 name-squatter-mv     1mmRKzj… <named list [42]>
+#>  6 name-squatter-upload 14xF80v… <named list [42]>
+#>  7 name-squatter-rename 1tlu9V0… <named list [42]>
+#>  8 name-squatter-mv     1YUJAtj… <named list [42]>
+#>  9 name-squatter-upload 16s2dn6… <named list [42]>
+#> 10 name-squatter-rename 1PGHX05… <named list [42]>
 #> # ℹ 73 more rows
 
 # Clean up
 drive_rm("chicken-trash.txt")
 #> File deleted:
-#> • chicken-trash.txt <id: 1Ie_fOYbXEmDsvwjVLObzse0ALK2Tm0gi>
+#> • chicken-trash.txt <id: 1JOQSuFb6bcGeUxpEnyl8BAelMVsjvLhS>
 ```
