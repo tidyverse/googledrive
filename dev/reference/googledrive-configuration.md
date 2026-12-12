@@ -75,23 +75,23 @@ the the withr package (<https://withr.r-lib.org>).
 # message: "Created Drive file"
 (x <- drive_create("drive-quiet-demo", type = "document"))
 #> Created Drive file:
-#> • drive-quiet-demo <id: 1J3yVd0fSrwMqiy61inatKIvSQ7o4G5E9LbhFl9YXurQ>
+#> • drive-quiet-demo <id: 1jzZKRjQ56HSzCf-aOF7qL91J1VIOXZzhLA5ei50lb_s>
 #> With MIME type:
 #> • application/vnd.google-apps.document
 #> # A dribble: 1 × 3
 #>   name             id       drive_resource   
 #>   <chr>            <drv_id> <list>           
-#> 1 drive-quiet-demo 1J3yVd0… <named list [38]>
+#> 1 drive-quiet-demo 1jzZKRj… <named list [38]>
 
 # message: "File updated"
 x <- drive_update(x, starred = TRUE)
 #> File updated:
-#> • drive-quiet-demo <id: 1J3yVd0fSrwMqiy61inatKIvSQ7o4G5E9LbhFl9YXurQ>
+#> • drive-quiet-demo <id: 1jzZKRjQ56HSzCf-aOF7qL91J1VIOXZzhLA5ei50lb_s>
 drive_reveal(x, "starred")
 #> # A dribble: 1 × 4
 #>   name             starred id       drive_resource   
 #>   <chr>            <lgl>   <drv_id> <list>           
-#> 1 drive-quiet-demo TRUE    1J3yVd0… <named list [39]>
+#> 1 drive-quiet-demo TRUE    1jzZKRj… <named list [39]>
 
 # suppress messages for a small amount of code
 with_drive_quiet(
@@ -103,7 +103,7 @@ x$name
 # message: "File updated"
 x <- drive_update(x, media = drive_example_local("chicken.txt"))
 #> File updated:
-#> • drive-quiet-works <id: 1J3yVd0fSrwMqiy61inatKIvSQ7o4G5E9LbhFl9YXurQ>
+#> • drive-quiet-works <id: 1jzZKRjQ56HSzCf-aOF7qL91J1VIOXZzhLA5ei50lb_s>
 
 # suppress messages within a specific scope, e.g. function
 unstar <- function(y) {
@@ -115,10 +115,10 @@ drive_reveal(x, "starred")
 #> # A dribble: 1 × 4
 #>   name              starred id       drive_resource   
 #>   <chr>             <lgl>   <drv_id> <list>           
-#> 1 drive-quiet-works FALSE   1J3yVd0… <named list [39]>
+#> 1 drive-quiet-works FALSE   1jzZKRj… <named list [39]>
 
 # Clean up
 drive_rm(x)
 #> File deleted:
-#> • drive-quiet-works <id: 1J3yVd0fSrwMqiy61inatKIvSQ7o4G5E9LbhFl9YXurQ>
+#> • drive-quiet-works <id: 1jzZKRjQ56HSzCf-aOF7qL91J1VIOXZzhLA5ei50lb_s>
 ```

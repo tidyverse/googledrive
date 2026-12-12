@@ -82,12 +82,12 @@ Wraps the `files.create` endpoint:
 # Create folder named 'ghi', then another below named it 'jkl' and star it
 ghi <- drive_mkdir("ghi")
 #> Created Drive file:
-#> • ghi <id: 1KMUMsNH0pa14ssbHGbdaegpbCgVy5SgU>
+#> • ghi <id: 1HQEpPElpRXchS5nhQcXfvcAjm-VQVnSC>
 #> With MIME type:
 #> • application/vnd.google-apps.folder
 jkl <- drive_mkdir("ghi/jkl", starred = TRUE)
 #> Created Drive file:
-#> • jkl <id: 1gUEnlqtcHIxgYTAwLjNE4d6UiQbyTIQm>
+#> • jkl <id: 1aJQRq-J-LwQl3QUhDzIlhXytk0PGUpw2>
 #> With MIME type:
 #> • application/vnd.google-apps.folder
 
@@ -98,7 +98,7 @@ purrr::pluck(jkl, "drive_resource", 1, "starred")
 # Another way to create folder 'mno' in folder 'ghi'
 drive_mkdir("mno", path = "ghi")
 #> Created Drive file:
-#> • mno <id: 1yRV2CH3fncl5pk5vcT7AFhs3jPuSmhf1>
+#> • mno <id: 1IGqqBrJSLydiXycdXzvFoLdtb5tSwDzL>
 #> With MIME type:
 #> • application/vnd.google-apps.folder
 
@@ -107,7 +107,7 @@ drive_mkdir("mno", path = "ghi")
 # and setting the new folder's description
 pqr <- drive_mkdir("pqr", path = ghi, description = "I am a folder")
 #> Created Drive file:
-#> • pqr <id: 1ZJblcZPSp52Dj2zd--U1lK0fatrm6GnK>
+#> • pqr <id: 1xgBj5lm66xcYQ9qd6sT2Y--QChAP-v3G>
 #> With MIME type:
 #> • application/vnd.google-apps.folder
 
@@ -119,20 +119,20 @@ purrr::pluck(pqr, "drive_resource", 1, "description")
 # THIS WILL ERROR!
 drive_create("name-squatter-mkdir", path = ghi)
 #> Created Drive file:
-#> • name-squatter-mkdir <id: 1I7H9JdPSiMtCuL5yMyF3Ezq7Q65g2GPX>
+#> • name-squatter-mkdir <id: 1zimvF7FcMaRGOkEAr30ZPpqG6xSdmNJ6>
 #> With MIME type:
 #> • application/octet-stream
 drive_mkdir("name-squatter-mkdir", path = ghi, overwrite = FALSE)
 #> Error in check_for_overwrite(params[["parents"]], params[["name"]], overwrite): 1 item already exists at the target filepath and `overwrite =
 #> FALSE`:
-#> • name-squatter-mkdir <id: 1I7H9JdPSiMtCuL5yMyF3Ezq7Q65g2GPX>
+#> • name-squatter-mkdir <id: 1zimvF7FcMaRGOkEAr30ZPpqG6xSdmNJ6>
 
 # `overwrite = TRUE` moves the existing item to trash, then proceeds
 drive_mkdir("name-squatter-mkdir", path = ghi, overwrite = TRUE)
 #> File trashed:
-#> • name-squatter-mkdir <id: 1I7H9JdPSiMtCuL5yMyF3Ezq7Q65g2GPX>
+#> • name-squatter-mkdir <id: 1zimvF7FcMaRGOkEAr30ZPpqG6xSdmNJ6>
 #> Created Drive file:
-#> • name-squatter-mkdir <id: 1HB9aXiIyFVFxUXsgeFHUpEPciDG70fRF>
+#> • name-squatter-mkdir <id: 19nimFC8CDmn_HlkPcs468yGN77Wh2_Zt>
 #> With MIME type:
 #> • application/vnd.google-apps.folder
 
@@ -141,13 +141,13 @@ drive_ls("ghi")
 #> # A dribble: 4 × 3
 #>   name                id                                drive_resource
 #>   <chr>               <drv_id>                          <list>        
-#> 1 name-squatter-mkdir 1HB9aXiIyFVFxUXsgeFHUpEPciDG70fRF <named list>  
-#> 2 pqr                 1ZJblcZPSp52Dj2zd--U1lK0fatrm6GnK <named list>  
-#> 3 mno                 1yRV2CH3fncl5pk5vcT7AFhs3jPuSmhf1 <named list>  
-#> 4 jkl                 1gUEnlqtcHIxgYTAwLjNE4d6UiQbyTIQm <named list>  
+#> 1 name-squatter-mkdir 19nimFC8CDmn_HlkPcs468yGN77Wh2_Zt <named list>  
+#> 2 pqr                 1xgBj5lm66xcYQ9qd6sT2Y--QChAP-v3G <named list>  
+#> 3 mno                 1IGqqBrJSLydiXycdXzvFoLdtb5tSwDzL <named list>  
+#> 4 jkl                 1aJQRq-J-LwQl3QUhDzIlhXytk0PGUpw2 <named list>  
 
 # Clean up
 drive_rm(ghi)
 #> File deleted:
-#> • ghi <id: 1KMUMsNH0pa14ssbHGbdaegpbCgVy5SgU>
+#> • ghi <id: 1HQEpPElpRXchS5nhQcXfvcAjm-VQVnSC>
 ```

@@ -80,7 +80,7 @@ iterating over the `local_files` using
 
 folder <- drive_mkdir("upload-into-me-article-demo")
 #> Created Drive file:
-#> • 'upload-into-me-article-demo' <id: 1dhIIaPLTJ-KybCmYzhLYYvYLLGArs4Yt>
+#> • 'upload-into-me-article-demo' <id: 1_EPsHSdatO2l3Pb1PQOqcyiDu-kpu5DC>
 #> With MIME type:
 #> • 'application/vnd.google-apps.folder'
 with_drive_quiet(
@@ -96,14 +96,14 @@ drive_ls(folder)
 #> # A dribble: 8 × 3
 #>   name            id                                drive_resource   
 #>   <chr>           <drv_id>                          <list>           
-#> 1 r_logo.jpg      1MqAXDiLEWWwZs04WM-6hUGJtwyy7bW9Y <named list [46]>
-#> 2 r_about.html    1BsgeehfnPV3QSTjbvORETCqfBRG6x6qF <named list [45]>
-#> 3 markdown.md     1b1DRbgx_05Kp-mW3BMA6f4OouneAO3UJ <named list [44]>
-#> 4 imdb_latin1.csv 1rmtFwFQKfvKMq_XR5401FyWmxlJHsvWr <named list [44]>
-#> 5 chicken.txt     1Dt0BhlCgWceyXFYya8lw_KQJBTQy6W8C <named list [45]>
-#> 6 chicken.pdf     1EzzB0gwIm7yLI_KGpAwEYsxkmPxvVf4p <named list [45]>
-#> 7 chicken.jpg     1bt48Tgi7qTRp8-7g45sN7njU2F8EJR98 <named list [46]>
-#> 8 chicken.csv     1EwiSUFFyeiDVzZZCilkbROU8Lf4uOXRT <named list [44]>
+#> 1 r_logo.jpg      1jq3bPQ2mLXVjNo4s2kesW-tRhELN4GWk <named list [46]>
+#> 2 r_about.html    1sn0yJbxMQZCAGZJmNCu1NhL1Thtoh5wY <named list [45]>
+#> 3 markdown.md     1Dv44owgsPLGQy0pl3mz6OxSVTbNsnHDh <named list [44]>
+#> 4 imdb_latin1.csv 1_RhKUXArAKQc69Tl73j1B5smBuwqStqE <named list [44]>
+#> 5 chicken.txt     1uveVz9HHuMa9vu7nP4Q5i1cUbBWDUSmS <named list [45]>
+#> 6 chicken.pdf     1xpJwZ5-yXyzE-_xBwdDwxW7UB5c1a9DH <named list [45]>
+#> 7 chicken.jpg     1x5TK_L-jcVGTTfE9H0pDnnGuUmgzRlh2 <named list [46]>
+#> 8 chicken.csv     1lxzKhW5O6xXBOMB3sxIoss2NjWetdgSz <named list [45]>
 ```
 
 Now let’s reflect on the `files` object returned by this operation.
@@ -137,14 +137,14 @@ bind_rows(files)
 #> # A dribble: 8 × 3
 #>   name            id                                drive_resource   
 #>   <chr>           <drv_id>                          <list>           
-#> 1 chicken.csv     1EwiSUFFyeiDVzZZCilkbROU8Lf4uOXRT <named list [44]>
-#> 2 chicken.jpg     1bt48Tgi7qTRp8-7g45sN7njU2F8EJR98 <named list [46]>
-#> 3 chicken.pdf     1EzzB0gwIm7yLI_KGpAwEYsxkmPxvVf4p <named list [44]>
-#> 4 chicken.txt     1Dt0BhlCgWceyXFYya8lw_KQJBTQy6W8C <named list [44]>
-#> 5 imdb_latin1.csv 1rmtFwFQKfvKMq_XR5401FyWmxlJHsvWr <named list [44]>
-#> 6 markdown.md     1b1DRbgx_05Kp-mW3BMA6f4OouneAO3UJ <named list [44]>
-#> 7 r_about.html    1BsgeehfnPV3QSTjbvORETCqfBRG6x6qF <named list [44]>
-#> 8 r_logo.jpg      1MqAXDiLEWWwZs04WM-6hUGJtwyy7bW9Y <named list [46]>
+#> 1 chicken.csv     1lxzKhW5O6xXBOMB3sxIoss2NjWetdgSz <named list [44]>
+#> 2 chicken.jpg     1x5TK_L-jcVGTTfE9H0pDnnGuUmgzRlh2 <named list [46]>
+#> 3 chicken.pdf     1xpJwZ5-yXyzE-_xBwdDwxW7UB5c1a9DH <named list [44]>
+#> 4 chicken.txt     1uveVz9HHuMa9vu7nP4Q5i1cUbBWDUSmS <named list [44]>
+#> 5 imdb_latin1.csv 1_RhKUXArAKQc69Tl73j1B5smBuwqStqE <named list [44]>
+#> 6 markdown.md     1Dv44owgsPLGQy0pl3mz6OxSVTbNsnHDh <named list [44]>
+#> 7 r_about.html    1sn0yJbxMQZCAGZJmNCu1NhL1Thtoh5wY <named list [44]>
+#> 8 r_logo.jpg      1jq3bPQ2mLXVjNo4s2kesW-tRhELN4GWk <named list [46]>
 ```
 
 Below we show another way to finesse this by using a variant of
@@ -164,47 +164,47 @@ inputs: the list of dribbles from above and the vector of new names.
 ``` r
 
 (new_names <- glue("{Sys.Date()}_{basename(local_files)}"))
-#> 2026-12-11_chicken.csv
-#> 2026-12-11_chicken.jpg
-#> 2026-12-11_chicken.pdf
-#> 2026-12-11_chicken.txt
-#> 2026-12-11_imdb_latin1.csv
-#> 2026-12-11_markdown.md
-#> 2026-12-11_r_about.html
-#> 2026-12-11_r_logo.jpg
+#> 2026-12-12_chicken.csv
+#> 2026-12-12_chicken.jpg
+#> 2026-12-12_chicken.pdf
+#> 2026-12-12_chicken.txt
+#> 2026-12-12_imdb_latin1.csv
+#> 2026-12-12_markdown.md
+#> 2026-12-12_r_about.html
+#> 2026-12-12_r_logo.jpg
 files_dribble <- map2_dfr(files, new_names, drive_rename)
 #> Original file:
-#> • 'chicken.csv' <id: 1EwiSUFFyeiDVzZZCilkbROU8Lf4uOXRT>
+#> • 'chicken.csv' <id: 1lxzKhW5O6xXBOMB3sxIoss2NjWetdgSz>
 #> Has been renamed:
-#> • '2026-12-11_chicken.csv' <id: 1EwiSUFFyeiDVzZZCilkbROU8Lf4uOXRT>
+#> • '2026-12-12_chicken.csv' <id: 1lxzKhW5O6xXBOMB3sxIoss2NjWetdgSz>
 #> Original file:
-#> • 'chicken.jpg' <id: 1bt48Tgi7qTRp8-7g45sN7njU2F8EJR98>
+#> • 'chicken.jpg' <id: 1x5TK_L-jcVGTTfE9H0pDnnGuUmgzRlh2>
 #> Has been renamed:
-#> • '2026-12-11_chicken.jpg' <id: 1bt48Tgi7qTRp8-7g45sN7njU2F8EJR98>
+#> • '2026-12-12_chicken.jpg' <id: 1x5TK_L-jcVGTTfE9H0pDnnGuUmgzRlh2>
 #> Original file:
-#> • 'chicken.pdf' <id: 1EzzB0gwIm7yLI_KGpAwEYsxkmPxvVf4p>
+#> • 'chicken.pdf' <id: 1xpJwZ5-yXyzE-_xBwdDwxW7UB5c1a9DH>
 #> Has been renamed:
-#> • '2026-12-11_chicken.pdf' <id: 1EzzB0gwIm7yLI_KGpAwEYsxkmPxvVf4p>
+#> • '2026-12-12_chicken.pdf' <id: 1xpJwZ5-yXyzE-_xBwdDwxW7UB5c1a9DH>
 #> Original file:
-#> • 'chicken.txt' <id: 1Dt0BhlCgWceyXFYya8lw_KQJBTQy6W8C>
+#> • 'chicken.txt' <id: 1uveVz9HHuMa9vu7nP4Q5i1cUbBWDUSmS>
 #> Has been renamed:
-#> • '2026-12-11_chicken.txt' <id: 1Dt0BhlCgWceyXFYya8lw_KQJBTQy6W8C>
+#> • '2026-12-12_chicken.txt' <id: 1uveVz9HHuMa9vu7nP4Q5i1cUbBWDUSmS>
 #> Original file:
-#> • 'imdb_latin1.csv' <id: 1rmtFwFQKfvKMq_XR5401FyWmxlJHsvWr>
+#> • 'imdb_latin1.csv' <id: 1_RhKUXArAKQc69Tl73j1B5smBuwqStqE>
 #> Has been renamed:
-#> • '2026-12-11_imdb_latin1.csv' <id: 1rmtFwFQKfvKMq_XR5401FyWmxlJHsvWr>
+#> • '2026-12-12_imdb_latin1.csv' <id: 1_RhKUXArAKQc69Tl73j1B5smBuwqStqE>
 #> Original file:
-#> • 'markdown.md' <id: 1b1DRbgx_05Kp-mW3BMA6f4OouneAO3UJ>
+#> • 'markdown.md' <id: 1Dv44owgsPLGQy0pl3mz6OxSVTbNsnHDh>
 #> Has been renamed:
-#> • '2026-12-11_markdown.md' <id: 1b1DRbgx_05Kp-mW3BMA6f4OouneAO3UJ>
+#> • '2026-12-12_markdown.md' <id: 1Dv44owgsPLGQy0pl3mz6OxSVTbNsnHDh>
 #> Original file:
-#> • 'r_about.html' <id: 1BsgeehfnPV3QSTjbvORETCqfBRG6x6qF>
+#> • 'r_about.html' <id: 1sn0yJbxMQZCAGZJmNCu1NhL1Thtoh5wY>
 #> Has been renamed:
-#> • '2026-12-11_r_about.html' <id: 1BsgeehfnPV3QSTjbvORETCqfBRG6x6qF>
+#> • '2026-12-12_r_about.html' <id: 1sn0yJbxMQZCAGZJmNCu1NhL1Thtoh5wY>
 #> Original file:
-#> • 'r_logo.jpg' <id: 1MqAXDiLEWWwZs04WM-6hUGJtwyy7bW9Y>
+#> • 'r_logo.jpg' <id: 1jq3bPQ2mLXVjNo4s2kesW-tRhELN4GWk>
 #> Has been renamed:
-#> • '2026-12-11_r_logo.jpg' <id: 1MqAXDiLEWWwZs04WM-6hUGJtwyy7bW9Y>
+#> • '2026-12-12_r_logo.jpg' <id: 1jq3bPQ2mLXVjNo4s2kesW-tRhELN4GWk>
 ```
 
 We use
@@ -222,14 +222,14 @@ drive_ls(folder)
 #> # A dribble: 8 × 3
 #>   name                       id                                drive_resource   
 #>   <chr>                      <drv_id>                          <list>           
-#> 1 2026-12-11_r_logo.jpg      1MqAXDiLEWWwZs04WM-6hUGJtwyy7bW9Y <named list [46]>
-#> 2 2026-12-11_r_about.html    1BsgeehfnPV3QSTjbvORETCqfBRG6x6qF <named list [45]>
-#> 3 2026-12-11_markdown.md     1b1DRbgx_05Kp-mW3BMA6f4OouneAO3UJ <named list [44]>
-#> 4 2026-12-11_imdb_latin1.csv 1rmtFwFQKfvKMq_XR5401FyWmxlJHsvWr <named list [44]>
-#> 5 2026-12-11_chicken.txt     1Dt0BhlCgWceyXFYya8lw_KQJBTQy6W8C <named list [45]>
-#> 6 2026-12-11_chicken.pdf     1EzzB0gwIm7yLI_KGpAwEYsxkmPxvVf4p <named list [45]>
-#> 7 2026-12-11_chicken.jpg     1bt48Tgi7qTRp8-7g45sN7njU2F8EJR98 <named list [46]>
-#> 8 2026-12-11_chicken.csv     1EwiSUFFyeiDVzZZCilkbROU8Lf4uOXRT <named list [44]>
+#> 1 2026-12-12_r_logo.jpg      1jq3bPQ2mLXVjNo4s2kesW-tRhELN4GWk <named list [46]>
+#> 2 2026-12-12_r_about.html    1sn0yJbxMQZCAGZJmNCu1NhL1Thtoh5wY <named list [45]>
+#> 3 2026-12-12_markdown.md     1Dv44owgsPLGQy0pl3mz6OxSVTbNsnHDh <named list [44]>
+#> 4 2026-12-12_imdb_latin1.csv 1_RhKUXArAKQc69Tl73j1B5smBuwqStqE <named list [44]>
+#> 5 2026-12-12_chicken.txt     1uveVz9HHuMa9vu7nP4Q5i1cUbBWDUSmS <named list [45]>
+#> 6 2026-12-12_chicken.pdf     1xpJwZ5-yXyzE-_xBwdDwxW7UB5c1a9DH <named list [45]>
+#> 7 2026-12-12_chicken.jpg     1x5TK_L-jcVGTTfE9H0pDnnGuUmgzRlh2 <named list [46]>
+#> 8 2026-12-12_chicken.csv     1lxzKhW5O6xXBOMB3sxIoss2NjWetdgSz <named list [45]>
 ```
 
 Let’s confirm that, by using `map2_df2()` instead of
@@ -242,14 +242,14 @@ files_dribble
 #> # A dribble: 8 × 3
 #>   name                       id                                drive_resource   
 #>   <chr>                      <drv_id>                          <list>           
-#> 1 2026-12-11_chicken.csv     1EwiSUFFyeiDVzZZCilkbROU8Lf4uOXRT <named list [44]>
-#> 2 2026-12-11_chicken.jpg     1bt48Tgi7qTRp8-7g45sN7njU2F8EJR98 <named list [46]>
-#> 3 2026-12-11_chicken.pdf     1EzzB0gwIm7yLI_KGpAwEYsxkmPxvVf4p <named list [45]>
-#> 4 2026-12-11_chicken.txt     1Dt0BhlCgWceyXFYya8lw_KQJBTQy6W8C <named list [45]>
-#> 5 2026-12-11_imdb_latin1.csv 1rmtFwFQKfvKMq_XR5401FyWmxlJHsvWr <named list [44]>
-#> 6 2026-12-11_markdown.md     1b1DRbgx_05Kp-mW3BMA6f4OouneAO3UJ <named list [44]>
-#> 7 2026-12-11_r_about.html    1BsgeehfnPV3QSTjbvORETCqfBRG6x6qF <named list [45]>
-#> 8 2026-12-11_r_logo.jpg      1MqAXDiLEWWwZs04WM-6hUGJtwyy7bW9Y <named list [46]>
+#> 1 2026-12-12_chicken.csv     1lxzKhW5O6xXBOMB3sxIoss2NjWetdgSz <named list [45]>
+#> 2 2026-12-12_chicken.jpg     1x5TK_L-jcVGTTfE9H0pDnnGuUmgzRlh2 <named list [46]>
+#> 3 2026-12-12_chicken.pdf     1xpJwZ5-yXyzE-_xBwdDwxW7UB5c1a9DH <named list [45]>
+#> 4 2026-12-12_chicken.txt     1uveVz9HHuMa9vu7nP4Q5i1cUbBWDUSmS <named list [45]>
+#> 5 2026-12-12_imdb_latin1.csv 1_RhKUXArAKQc69Tl73j1B5smBuwqStqE <named list [44]>
+#> 6 2026-12-12_markdown.md     1Dv44owgsPLGQy0pl3mz6OxSVTbNsnHDh <named list [44]>
+#> 7 2026-12-12_r_about.html    1sn0yJbxMQZCAGZJmNCu1NhL1Thtoh5wY <named list [45]>
+#> 8 2026-12-12_r_logo.jpg      1jq3bPQ2mLXVjNo4s2kesW-tRhELN4GWk <named list [46]>
 ```
 
 What if you wanted to get a list back, because your downstream
@@ -291,5 +291,5 @@ way to delete these files is to delete their enclosing folder.
 
 drive_rm(folder)
 #> File deleted:
-#> • 'upload-into-me-article-demo' <id: 1dhIIaPLTJ-KybCmYzhLYYvYLLGArs4Yt>
+#> • 'upload-into-me-article-demo' <id: 1_EPsHSdatO2l3Pb1PQOqcyiDu-kpu5DC>
 ```
