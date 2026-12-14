@@ -95,7 +95,7 @@ Wraps the `files.create` endpoint:
 # your 'My Drive' root folder and star it
 wordstar <- drive_create("WordStar", type = "document", starred = TRUE)
 #> Created Drive file:
-#> • WordStar <id: 1wVHwPx4grUqFy3LnVLXxsr5DJkEfsWvG6ZeIPiDFI5g>
+#> • WordStar <id: 1nqe-ax55Ddui-qa-l2ySeLYfAlTU6RjLyASYGjg-baw>
 #> With MIME type:
 #> • application/vnd.google-apps.document
 
@@ -111,7 +111,7 @@ execuvision <- drive_create(
   description = "deeply nested bullet lists FTW"
 )
 #> Created Drive file:
-#> • ExecuVision <id: 1_24Z71NRcYbXfZYetPxjmgC_DGscPYLm1L5q7sAA8F4>
+#> • ExecuVision <id: 1q2rHJL7Lc0eROvvyahZjViKmn_-BTJxpqmtApguuReI>
 #> With MIME type:
 #> • application/vnd.google-apps.presentation
 
@@ -126,19 +126,19 @@ drive_browse(execuvision)
 # then create an empty new Google Sheet in it
 b4xl <- drive_mkdir("b4xl")
 #> Created Drive file:
-#> • b4xl <id: 1QernioLjfpsWcqF8seCAQIGaWMNdsbOc>
+#> • b4xl <id: 1Ljc9KvQpnsPK5S450h1XJigLL8Qkr2no>
 #> With MIME type:
 #> • application/vnd.google-apps.folder
 drive_create("VisiCalc", path = b4xl, type = "spreadsheet")
 #> Created Drive file:
-#> • VisiCalc <id: 1L6hVDPcoSTYZy32mWETjzhS5TDtf2k8C6Vnw1KtdC14>
+#> • VisiCalc <id: 1-XgcCpNOZtO0LRkDIZcu0D5o-WBb0ZQjrf0hvgOKzIY>
 #> With MIME type:
 #> • application/vnd.google-apps.spreadsheet
 
 # Another way to create a Google Sheet in the folder 'b4xl'
 drive_create("b4xl/SuperCalc", type = "spreadsheet")
 #> Created Drive file:
-#> • SuperCalc <id: 1sCMvo7bJIfnHrsvsKb-EJun4BbVu2M7a8j86DXrTPps>
+#> • SuperCalc <id: 1YqJ3BKz5TftBwlMvEMNb0cGcn6IElS8MJaVTScwQgrE>
 #> With MIME type:
 #> • application/vnd.google-apps.spreadsheet
 
@@ -146,7 +146,7 @@ drive_create("b4xl/SuperCalc", type = "spreadsheet")
 # this time specifying parent `path` as a character
 drive_create("Lotus 1-2-3", path = "b4xl", type = "spreadsheet")
 #> Created Drive file:
-#> • Lotus 1-2-3 <id: 1gdPDNKh5pDuMfXCJ3a8LK4H7WAI_vbfAx34Ay43zoaY>
+#> • Lotus 1-2-3 <id: 1gpVI2xTVJ2y5_vbOzghgGLbvwv3g1mROAFcxSb1uo78>
 #> With MIME type:
 #> • application/vnd.google-apps.spreadsheet
 
@@ -155,30 +155,30 @@ drive_ls("b4xl")
 #> # A dribble: 3 × 3
 #>   name        id       drive_resource   
 #>   <chr>       <drv_id> <list>           
-#> 1 Lotus 1-2-3 1gdPDNK… <named list [38]>
-#> 2 SuperCalc   1sCMvo7… <named list [39]>
-#> 3 VisiCalc    1L6hVDP… <named list [39]>
+#> 1 Lotus 1-2-3 1gpVI2x… <named list [38]>
+#> 2 SuperCalc   1YqJ3BK… <named list [39]>
+#> 3 VisiCalc    1-XgcCp… <named list [39]>
 
 # `overwrite = FALSE` errors if file already exists at target filepath
 # THIS WILL ERROR!
 drive_create("VisiCalc", path = b4xl, overwrite = FALSE)
 #> Error in check_for_overwrite(params[["parents"]], params[["name"]], overwrite): 1 item already exists at the target filepath and `overwrite =
 #> FALSE`:
-#> • VisiCalc <id: 1L6hVDPcoSTYZy32mWETjzhS5TDtf2k8C6Vnw1KtdC14>
+#> • VisiCalc <id: 1-XgcCpNOZtO0LRkDIZcu0D5o-WBb0ZQjrf0hvgOKzIY>
 
 # `overwrite = TRUE` moves an existing file to trash, then proceeds
 drive_create("VisiCalc", path = b4xl, overwrite = TRUE)
 #> File trashed:
-#> • VisiCalc <id: 1L6hVDPcoSTYZy32mWETjzhS5TDtf2k8C6Vnw1KtdC14>
+#> • VisiCalc <id: 1-XgcCpNOZtO0LRkDIZcu0D5o-WBb0ZQjrf0hvgOKzIY>
 #> Created Drive file:
-#> • VisiCalc <id: 1XMwmA0TbbbXxauFUuYzOCMFJe-cKcIWI>
+#> • VisiCalc <id: 1T3viP_XyYOPWNsuJrMDs9ck6jiF5pu_j>
 #> With MIME type:
 #> • application/octet-stream
 
 # Clean up
 drive_rm(wordstar, b4xl, execuvision)
 #> Files deleted:
-#> • WordStar <id: 1wVHwPx4grUqFy3LnVLXxsr5DJkEfsWvG6ZeIPiDFI5g>
-#> • b4xl <id: 1QernioLjfpsWcqF8seCAQIGaWMNdsbOc>
-#> • ExecuVision <id: 1_24Z71NRcYbXfZYetPxjmgC_DGscPYLm1L5q7sAA8F4>
+#> • WordStar <id: 1nqe-ax55Ddui-qa-l2ySeLYfAlTU6RjLyASYGjg-baw>
+#> • b4xl <id: 1Ljc9KvQpnsPK5S450h1XJigLL8Qkr2no>
+#> • ExecuVision <id: 1q2rHJL7Lc0eROvvyahZjViKmn_-BTJxpqmtApguuReI>
 ```
