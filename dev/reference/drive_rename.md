@@ -65,40 +65,40 @@ a tibble with one row per file.
 # Create a file to rename
 file <- drive_create("file-to-rename")
 #> Created Drive file:
-#> • file-to-rename <id: 1DxaFVR-M2rCEQ0RWyeDRG5klKZZzfmn2>
+#> • file-to-rename <id: 1bo8XiIyUcZDRLI9gzJCnOwssXKpr3XfT>
 #> With MIME type:
 #> • application/octet-stream
 
 # Rename it
 file <- drive_rename(file, name = "renamed-file")
 #> Original file:
-#> • file-to-rename <id: 1DxaFVR-M2rCEQ0RWyeDRG5klKZZzfmn2>
+#> • file-to-rename <id: 1bo8XiIyUcZDRLI9gzJCnOwssXKpr3XfT>
 #> Has been renamed:
-#> • renamed-file <id: 1DxaFVR-M2rCEQ0RWyeDRG5klKZZzfmn2>
+#> • renamed-file <id: 1bo8XiIyUcZDRLI9gzJCnOwssXKpr3XfT>
 
 # `overwrite = FALSE` errors if something already exists at target filepath
 # THIS WILL ERROR!
 drive_create("name-squatter-rename")
 #> Created Drive file:
-#> • name-squatter-rename <id: 1BBJsmXFzk2F-36wNEA-YNP3Jig1yxorl>
+#> • name-squatter-rename <id: 16gyZuV4lQa9bR-zXJzZplXwMaxPv0CeR>
 #> With MIME type:
 #> • application/octet-stream
 drive_rename(file, name = "name-squatter-rename", overwrite = FALSE)
 #> Error in check_for_overwrite(parent = params[["addParents"]] %||% parent_before,     name = params[["name"]] %||% file$name, overwrite = overwrite): 1 item already exists at the target filepath and `overwrite =
 #> FALSE`:
-#> • name-squatter-rename <id: 1BBJsmXFzk2F-36wNEA-YNP3Jig1yxorl>
+#> • name-squatter-rename <id: 16gyZuV4lQa9bR-zXJzZplXwMaxPv0CeR>
 
 # `overwrite = TRUE` moves the existing item to trash, then proceeds
 file <- drive_rename(file, name = "name-squatter-rename", overwrite = TRUE)
 #> File trashed:
-#> • name-squatter-rename <id: 1BBJsmXFzk2F-36wNEA-YNP3Jig1yxorl>
+#> • name-squatter-rename <id: 16gyZuV4lQa9bR-zXJzZplXwMaxPv0CeR>
 #> Original file:
-#> • renamed-file <id: 1DxaFVR-M2rCEQ0RWyeDRG5klKZZzfmn2>
+#> • renamed-file <id: 1bo8XiIyUcZDRLI9gzJCnOwssXKpr3XfT>
 #> Has been renamed:
-#> • name-squatter-rename <id: 1DxaFVR-M2rCEQ0RWyeDRG5klKZZzfmn2>
+#> • name-squatter-rename <id: 1bo8XiIyUcZDRLI9gzJCnOwssXKpr3XfT>
 
 # Clean up
 drive_rm(file)
 #> File deleted:
-#> • name-squatter-rename <id: 1DxaFVR-M2rCEQ0RWyeDRG5klKZZzfmn2>
+#> • name-squatter-rename <id: 1bo8XiIyUcZDRLI9gzJCnOwssXKpr3XfT>
 ```

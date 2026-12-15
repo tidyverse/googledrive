@@ -90,19 +90,19 @@ file <- drive_example_remote("chicken.txt") |>
 #> Original file:
 #> • chicken.txt <id: 1wOLeWVRkTb6lDmLRiOhg9iKM7DlN762Y>
 #> Copied to file:
-#> • chicken-mv.txt <id: 1VvbNxC78J_3f66FvClnq1s0t7JpuJYtz>
+#> • chicken-mv.txt <id: 1qoZfVBG0ISf2lcFwwTSmwMBlT35dtzHM>
 
 # rename it, but leave in current folder (root folder, in this case)
 file <- drive_mv(file, "chicken-mv-renamed.txt")
 #> Original file:
-#> • chicken-mv.txt <id: 1VvbNxC78J_3f66FvClnq1s0t7JpuJYtz>
+#> • chicken-mv.txt <id: 1qoZfVBG0ISf2lcFwwTSmwMBlT35dtzHM>
 #> Has been renamed:
-#> • chicken-mv-renamed.txt <id: 1VvbNxC78J_3f66FvClnq1s0t7JpuJYtz>
+#> • chicken-mv-renamed.txt <id: 1qoZfVBG0ISf2lcFwwTSmwMBlT35dtzHM>
 
 # create a folder to move the file into
 folder <- drive_mkdir("mv-folder")
 #> Created Drive file:
-#> • mv-folder <id: 1ZGayk1WXJ6vVpwJq1gkRJ9u_cDcWPvrF>
+#> • mv-folder <id: 1ZAmOsoYFO4ItSJJ9ww_FSWbdC4XhwSoc>
 #> With MIME type:
 #> • application/vnd.google-apps.folder
 
@@ -110,59 +110,59 @@ folder <- drive_mkdir("mv-folder")
 # specify destination as a dribble
 file <- drive_mv(file, path = folder, name = "chicken-mv-re-renamed.txt")
 #> Original file:
-#> • chicken-mv-renamed.txt <id: 1VvbNxC78J_3f66FvClnq1s0t7JpuJYtz>
+#> • chicken-mv-renamed.txt <id: 1qoZfVBG0ISf2lcFwwTSmwMBlT35dtzHM>
 #> Has been renamed and moved:
 #> • mv-folder/chicken-mv-re-renamed.txt
-#>   <id: 1VvbNxC78J_3f66FvClnq1s0t7JpuJYtz>
+#>   <id: 1qoZfVBG0ISf2lcFwwTSmwMBlT35dtzHM>
 
 # verify renamed file is now in the folder
 drive_ls(folder)
 #> # A dribble: 1 × 3
 #>   name                      id       drive_resource   
 #>   <chr>                     <drv_id> <list>           
-#> 1 chicken-mv-re-renamed.txt 1VvbNxC… <named list [45]>
+#> 1 chicken-mv-re-renamed.txt 1qoZfVB… <named list [45]>
 
 # move the file back to root folder
 file <- drive_mv(file, "~/")
 #> Original file:
-#> • chicken-mv-re-renamed.txt <id: 1VvbNxC78J_3f66FvClnq1s0t7JpuJYtz>
+#> • chicken-mv-re-renamed.txt <id: 1qoZfVBG0ISf2lcFwwTSmwMBlT35dtzHM>
 #> Has been moved:
-#> • ~/chicken-mv-re-renamed.txt <id: 1VvbNxC78J_3f66FvClnq1s0t7JpuJYtz>
+#> • ~/chicken-mv-re-renamed.txt <id: 1qoZfVBG0ISf2lcFwwTSmwMBlT35dtzHM>
 
 # move it again
 # specify destination as path with trailing slash
 # to ensure we get a move vs. renaming it to "mv-folder"
 file <- drive_mv(file, "mv-folder/")
 #> Original file:
-#> • chicken-mv-re-renamed.txt <id: 1VvbNxC78J_3f66FvClnq1s0t7JpuJYtz>
+#> • chicken-mv-re-renamed.txt <id: 1qoZfVBG0ISf2lcFwwTSmwMBlT35dtzHM>
 #> Has been moved:
 #> • mv-folder/chicken-mv-re-renamed.txt
-#>   <id: 1VvbNxC78J_3f66FvClnq1s0t7JpuJYtz>
+#>   <id: 1qoZfVBG0ISf2lcFwwTSmwMBlT35dtzHM>
 
 # `overwrite = FALSE` errors if something already exists at target filepath
 # THIS WILL ERROR!
 drive_create("name-squatter-mv", path = "~/")
 #> Created Drive file:
-#> • name-squatter-mv <id: 1mfAVnNqKk-I0DI4_U1iueZYBwVZ1v8II>
+#> • name-squatter-mv <id: 1mHo_lQfI-eIweUqegPkHB9JcdcE4wTxM>
 #> With MIME type:
 #> • application/octet-stream
 drive_mv(file, path = "~/", name = "name-squatter-mv", overwrite = FALSE)
 #> Error in check_for_overwrite(parent = params[["addParents"]] %||% parent_before,     name = params[["name"]] %||% file$name, overwrite = overwrite): 1 item already exists at the target filepath and `overwrite =
 #> FALSE`:
-#> • name-squatter-mv <id: 1mfAVnNqKk-I0DI4_U1iueZYBwVZ1v8II>
+#> • name-squatter-mv <id: 1mHo_lQfI-eIweUqegPkHB9JcdcE4wTxM>
 
 # `overwrite = TRUE` moves the existing item to trash, then proceeds
 drive_mv(file, path = "~/", name = "name-squatter-mv", overwrite = TRUE)
 #> File trashed:
-#> • name-squatter-mv <id: 1mfAVnNqKk-I0DI4_U1iueZYBwVZ1v8II>
+#> • name-squatter-mv <id: 1mHo_lQfI-eIweUqegPkHB9JcdcE4wTxM>
 #> Original file:
-#> • chicken-mv-re-renamed.txt <id: 1VvbNxC78J_3f66FvClnq1s0t7JpuJYtz>
+#> • chicken-mv-re-renamed.txt <id: 1qoZfVBG0ISf2lcFwwTSmwMBlT35dtzHM>
 #> Has been renamed and moved:
-#> • ~/name-squatter-mv <id: 1VvbNxC78J_3f66FvClnq1s0t7JpuJYtz>
+#> • ~/name-squatter-mv <id: 1qoZfVBG0ISf2lcFwwTSmwMBlT35dtzHM>
 
 # Clean up
 drive_rm(file, folder)
 #> Files deleted:
-#> • chicken-mv-re-renamed.txt <id: 1VvbNxC78J_3f66FvClnq1s0t7JpuJYtz>
-#> • mv-folder <id: 1ZGayk1WXJ6vVpwJq1gkRJ9u_cDcWPvrF>
+#> • chicken-mv-re-renamed.txt <id: 1qoZfVBG0ISf2lcFwwTSmwMBlT35dtzHM>
+#> • mv-folder <id: 1ZAmOsoYFO4ItSJJ9ww_FSWbdC4XhwSoc>
 ```
