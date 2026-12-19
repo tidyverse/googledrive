@@ -58,13 +58,13 @@ file <- drive_example_remote("chicken_sheet") |>
 #> • chicken_sheet <id: 1SeFXkr3XdzPSuWauzPdN-XnaryOYmZ7sFiUF5t-wSVU>
 #> Copied to file:
 #> • chicken-sheet-for-shortcut
-#>   <id: 1b7g7wL2UD6ZuATucmR40jERjeepoCYTssnJ_AfYC2Bw>
+#>   <id: 1TQ27WlUjTuTnS2WU2bRoFub6icxMj_KeryP-2KptpnA>
 
 # Create a shortcut
 sc1 <- file |>
   shortcut_create(name = "shortcut-1")
 #> Created Drive file:
-#> • shortcut-1 <id: 1JObGRBXgZO7hcnvwWwjeUiixBKkYdKW2>
+#> • shortcut-1 <id: 1eTr_Z-6vwBW0QgpoY-jdZa3IErVen5tQ>
 #> With MIME type:
 #> • application/vnd.google-apps.shortcut
 
@@ -72,64 +72,64 @@ sc1 <- file |>
 sc1 <- sc1 |>
   drive_cp(name = "shortcut-2")
 #> Original file:
-#> • shortcut-1 <id: 1JObGRBXgZO7hcnvwWwjeUiixBKkYdKW2>
+#> • shortcut-1 <id: 1eTr_Z-6vwBW0QgpoY-jdZa3IErVen5tQ>
 #> Copied to file:
-#> • shortcut-2 <id: 1ZTk8ORGf88oqbd3507ZBRhwD86zv5d1R>
+#> • shortcut-2 <id: 1WEzNgrUuG6vfvzxKHFl_RRoznRCASj04>
 
 # Get the shortcuts
 (sc_dat <- drive_find("-[12]$", type = "shortcut"))
 #> # A dribble: 2 × 3
 #>   name       id                                drive_resource   
 #>   <chr>      <drv_id>                          <list>           
-#> 1 shortcut-2 1ZTk8ORGf88oqbd3507ZBRhwD86zv5d1R <named list [35]>
-#> 2 shortcut-1 1JObGRBXgZO7hcnvwWwjeUiixBKkYdKW2 <named list [35]>
+#> 1 shortcut-2 1WEzNgrUuG6vfvzxKHFl_RRoznRCASj04 <named list [35]>
+#> 2 shortcut-1 1eTr_Z-6vwBW0QgpoY-jdZa3IErVen5tQ <named list [35]>
 
 # Resolve them
 (resolved <- shortcut_resolve(sc_dat))
 #> ℹ Resolved 2 shortcuts found in 2 files:
-#> • shortcut-2 <id: 1ZTk8ORGf88oqbd3507ZBRhwD86zv5d1R> ->
+#> • shortcut-2 <id: 1WEzNgrUuG6vfvzxKHFl_RRoznRCASj04> ->
 #>   chicken-sheet-for-shortcut
-#>   <id: 1b7g7wL2UD6ZuATucmR40jERjeepoCYTssnJ_AfYC2Bw>
-#> • shortcut-1 <id: 1JObGRBXgZO7hcnvwWwjeUiixBKkYdKW2> ->
+#>   <id: 1TQ27WlUjTuTnS2WU2bRoFub6icxMj_KeryP-2KptpnA>
+#> • shortcut-1 <id: 1eTr_Z-6vwBW0QgpoY-jdZa3IErVen5tQ> ->
 #>   chicken-sheet-for-shortcut
-#>   <id: 1b7g7wL2UD6ZuATucmR40jERjeepoCYTssnJ_AfYC2Bw>
+#>   <id: 1TQ27WlUjTuTnS2WU2bRoFub6icxMj_KeryP-2KptpnA>
 #> # A dribble: 2 × 5
 #>   name                id       name_shortcut id_shortcut drive_resource
 #>   <chr>               <drv_id> <chr>         <drv_id>    <list>        
-#> 1 chicken-sheet-for-… 1b7g7wL… shortcut-2    1ZTk8OR…    <named list>  
-#> 2 chicken-sheet-for-… 1b7g7wL… shortcut-1    1JObGRB…    <named list>  
+#> 1 chicken-sheet-for-… 1TQ27Wl… shortcut-2    1WEzNgr…    <named list>  
+#> 2 chicken-sheet-for-… 1TQ27Wl… shortcut-1    1eTr_Z-…    <named list>  
 
 resolved$id
 #> <drive_id[2]>
-#> [1] 1b7g7wL2UD6ZuATucmR40jERjeepoCYTssnJ_AfYC2Bw
-#> [2] 1b7g7wL2UD6ZuATucmR40jERjeepoCYTssnJ_AfYC2Bw
+#> [1] 1TQ27WlUjTuTnS2WU2bRoFub6icxMj_KeryP-2KptpnA
+#> [2] 1TQ27WlUjTuTnS2WU2bRoFub6icxMj_KeryP-2KptpnA
 file$id
 #> <drive_id[1]>
-#> [1] 1b7g7wL2UD6ZuATucmR40jERjeepoCYTssnJ_AfYC2Bw
+#> [1] 1TQ27WlUjTuTnS2WU2bRoFub6icxMj_KeryP-2KptpnA
 
 # Delete the target file
 drive_rm(file)
 #> File deleted:
 #> • chicken-sheet-for-shortcut
-#>   <id: 1b7g7wL2UD6ZuATucmR40jERjeepoCYTssnJ_AfYC2Bw>
+#>   <id: 1TQ27WlUjTuTnS2WU2bRoFub6icxMj_KeryP-2KptpnA>
 
 # (Try to) resolve the shortcuts again
 shortcut_resolve(sc_dat)
 #> ℹ Resolved 0 of 2 shortcuts found in 2 files:
-#> • shortcut-2 <id: 1ZTk8ORGf88oqbd3507ZBRhwD86zv5d1R> -> NA
-#>   <id: 1b7g7wL2UD6ZuATucmR40jERjeepoCYTssnJ_AfYC2Bw>
-#> • shortcut-1 <id: 1JObGRBXgZO7hcnvwWwjeUiixBKkYdKW2> -> NA
-#>   <id: 1b7g7wL2UD6ZuATucmR40jERjeepoCYTssnJ_AfYC2Bw>
+#> • shortcut-2 <id: 1WEzNgrUuG6vfvzxKHFl_RRoznRCASj04> -> NA
+#>   <id: 1TQ27WlUjTuTnS2WU2bRoFub6icxMj_KeryP-2KptpnA>
+#> • shortcut-1 <id: 1eTr_Z-6vwBW0QgpoY-jdZa3IErVen5tQ> -> NA
+#>   <id: 1TQ27WlUjTuTnS2WU2bRoFub6icxMj_KeryP-2KptpnA>
 #> # A dribble: 2 × 5
 #>   name  id       name_shortcut id_shortcut drive_resource  
 #>   <chr> <drv_id> <chr>         <drv_id>    <list>          
-#> 1 NA    1b7g7wL… shortcut-2    1ZTk8OR…    <named list [3]>
-#> 2 NA    1b7g7wL… shortcut-1    1JObGRB…    <named list [3]>
+#> 1 NA    1TQ27Wl… shortcut-2    1WEzNgr…    <named list [3]>
+#> 2 NA    1TQ27Wl… shortcut-1    1eTr_Z-…    <named list [3]>
 # No error, but resolution is unsuccessful due to non-existent target
 
 # Clean up
 drive_rm(sc_dat)
 #> Files deleted:
-#> • shortcut-2 <id: 1ZTk8ORGf88oqbd3507ZBRhwD86zv5d1R>
-#> • shortcut-1 <id: 1JObGRBXgZO7hcnvwWwjeUiixBKkYdKW2>
+#> • shortcut-2 <id: 1WEzNgrUuG6vfvzxKHFl_RRoznRCASj04>
+#> • shortcut-1 <id: 1eTr_Z-6vwBW0QgpoY-jdZa3IErVen5tQ>
 ```

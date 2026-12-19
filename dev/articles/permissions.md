@@ -16,7 +16,7 @@ file <- drive_example_local("chicken.txt") |>
 #> Local file:
 #> • '/home/runner/work/_temp/Library/googledrive/extdata/example_files/chicken.txt'
 #> Uploaded into Drive file:
-#> • 'chicken-perm-article.txt' <id: 1fM7YawuZTuWkGktNTOUPVmiD9q7414av>
+#> • 'chicken-perm-article.txt' <id: 1e5M_cAtREYAA0Jerai1uYY_hkWQVG1kb>
 #> With MIME type:
 #> • 'text/plain'
 
@@ -24,7 +24,7 @@ file
 #> # A dribble: 1 × 5
 #>   name                     shared id       drive_resource permissions_resource
 #>   <chr>                    <lgl>  <drv_id> <list>         <list>              
-#> 1 chicken-perm-article.txt FALSE  1fM7Yaw… <named list>   <named list [2]>
+#> 1 chicken-perm-article.txt FALSE  1e5M_cA… <named list>   <named list [2]>
 ```
 
 `shared = FALSE` indicates that this file is not yet shared with anyone
@@ -68,12 +68,12 @@ file <- file |>
 #> • role = reader
 #> • type = anyone
 #> For file:
-#> • 'chicken-perm-article.txt' <id: 1fM7YawuZTuWkGktNTOUPVmiD9q7414av>
+#> • 'chicken-perm-article.txt' <id: 1e5M_cAtREYAA0Jerai1uYY_hkWQVG1kb>
 file
 #> # A dribble: 1 × 5
 #>   name                     shared id       drive_resource permissions_resource
 #>   <chr>                    <lgl>  <drv_id> <list>         <list>              
-#> 1 chicken-perm-article.txt TRUE   1fM7Yaw… <named list>   <named list [2]>
+#> 1 chicken-perm-article.txt TRUE   1e5M_cA… <named list>   <named list [2]>
 ```
 
 We see that the file is now `shared = TRUE`.
@@ -121,5 +121,5 @@ indicative output:
 
 drive_rm(file)
 #> File deleted:
-#> • 'chicken-perm-article.txt' <id: 1fM7YawuZTuWkGktNTOUPVmiD9q7414av>
+#> • 'chicken-perm-article.txt' <id: 1e5M_cAtREYAA0Jerai1uYY_hkWQVG1kb>
 ```

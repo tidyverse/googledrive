@@ -153,13 +153,13 @@ We can upload any file type.
 #> Local file:
 #> • '/home/runner/work/_temp/Library/googledrive/extdata/example_files/chicken.csv'
 #> Uploaded into Drive file:
-#> • 'index-chicken.csv' <id: 1peO57sRWWi0wmid-RqUv8gk2TsnRyHm5>
+#> • 'index-chicken.csv' <id: 1h5rOTGjixDVdGbwZrNHGrHU1ugyL1ixl>
 #> With MIME type:
 #> • 'text/csv'
 #> # A dribble: 1 × 3
 #>   name              id                                drive_resource   
 #>   <chr>             <drv_id>                          <list>           
-#> 1 index-chicken.csv 1peO57sRWWi0wmid-RqUv8gk2TsnRyHm5 <named list [44]>
+#> 1 index-chicken.csv 1h5rOTGjixDVdGbwZrNHGrHU1ugyL1ixl <named list [44]>
 ```
 
 Notice that file was uploaded as `text/csv`. Since this was a `.csv`
@@ -171,7 +171,7 @@ Google Spreadsheet. Let’s delete this file first.
 
 drive_rm(chicken)
 #> File deleted:
-#> • 'index-chicken.csv' <id: 1peO57sRWWi0wmid-RqUv8gk2TsnRyHm5>
+#> • 'index-chicken.csv' <id: 1h5rOTGjixDVdGbwZrNHGrHU1ugyL1ixl>
 
 # example of using a dribble as input
 chicken_sheet <- drive_example_local("chicken.csv") |>
@@ -182,7 +182,7 @@ chicken_sheet <- drive_example_local("chicken.csv") |>
 #> Local file:
 #> • '/home/runner/work/_temp/Library/googledrive/extdata/example_files/chicken.csv'
 #> Uploaded into Drive file:
-#> • 'index-chicken-sheet' <id: 1htzQFMfbFJGige4ds3khWRXNwgjPzOt2sKx-K2At16A>
+#> • 'index-chicken-sheet' <id: 1C_JbJK66Cdbz7WMIX34fvI90epVfUrWBQX3UiyapT5c>
 #> With MIME type:
 #> • 'application/vnd.google-apps.spreadsheet'
 ```
@@ -203,7 +203,7 @@ chicken_sheet |>
 #> # A dribble: 1 × 5
 #>   name                shared id       drive_resource    permissions_resource
 #>   <chr>               <lgl>  <drv_id> <list>            <list>              
-#> 1 index-chicken-sheet FALSE  1htzQFM… <named list [38]> <named list [2]>
+#> 1 index-chicken-sheet FALSE  1C_JbJK… <named list [38]> <named list [2]>
 ```
 
 Here’s how to grant anyone with the link permission to view this data
@@ -217,11 +217,11 @@ set.
 #> • role = reader
 #> • type = anyone
 #> For file:
-#> • 'index-chicken-sheet' <id: 1htzQFMfbFJGige4ds3khWRXNwgjPzOt2sKx-K2At16A>
+#> • 'index-chicken-sheet' <id: 1C_JbJK66Cdbz7WMIX34fvI90epVfUrWBQX3UiyapT5c>
 #> # A dribble: 1 × 5
 #>   name                shared id       drive_resource    permissions_resource
 #>   <chr>               <lgl>  <drv_id> <list>            <list>              
-#> 1 index-chicken-sheet TRUE   1htzQFM… <named list [39]> <named list [2]>
+#> 1 index-chicken-sheet TRUE   1C_JbJK… <named list [39]> <named list [2]>
 ```
 
 This comes up so often, there’s even a convenience wrapper,
@@ -242,7 +242,7 @@ chicken_sheet |>
 #> # A dribble: 1 × 7
 #>   name             published shared id       drive_resource permissions_resource
 #>   <chr>            <lgl>     <lgl>  <drv_id> <list>         <list>              
-#> 1 index-chicken-s… FALSE     TRUE   1htzQFM… <named list>   <named list [2]>    
+#> 1 index-chicken-s… FALSE     TRUE   1C_JbJK… <named list>   <named list [2]>    
 #> # ℹ 1 more variable: revision_resource <list>
 ```
 
@@ -254,11 +254,11 @@ will publish your most recent version.
 
 (chicken_sheet <- drive_publish(chicken_sheet))
 #> File now published:
-#> • 'index-chicken-sheet' <id: 1htzQFMfbFJGige4ds3khWRXNwgjPzOt2sKx-K2At16A>
+#> • 'index-chicken-sheet' <id: 1C_JbJK66Cdbz7WMIX34fvI90epVfUrWBQX3UiyapT5c>
 #> # A dribble: 1 × 7
 #>   name             published shared id       drive_resource permissions_resource
 #>   <chr>            <lgl>     <lgl>  <drv_id> <list>         <list>              
-#> 1 index-chicken-s… TRUE      TRUE   1htzQFM… <named list>   <named list [2]>    
+#> 1 index-chicken-s… TRUE      TRUE   1C_JbJK… <named list>   <named list [2]>    
 #> # ℹ 1 more variable: revision_resource <list>
 ```
 
@@ -277,7 +277,7 @@ extension in `path`. For example, if I would like to download the
 
 drive_download("index-chicken-sheet", type = "csv")
 #> File downloaded:
-#> • 'index-chicken-sheet' <id: 1htzQFMfbFJGige4ds3khWRXNwgjPzOt2sKx-K2At16A>
+#> • 'index-chicken-sheet' <id: 1C_JbJK66Cdbz7WMIX34fvI90epVfUrWBQX3UiyapT5c>
 #> Saved locally as:
 #> • 'index-chicken-sheet.csv'
 ```
@@ -292,7 +292,7 @@ drive_download(
   overwrite = TRUE
 )
 #> File downloaded:
-#> • 'index-chicken-sheet' <id: 1htzQFMfbFJGige4ds3khWRXNwgjPzOt2sKx-K2At16A>
+#> • 'index-chicken-sheet' <id: 1C_JbJK66Cdbz7WMIX34fvI90epVfUrWBQX3UiyapT5c>
 #> Saved locally as:
 #> • 'index-chicken-sheet.csv'
 ```
@@ -307,7 +307,7 @@ Google Sheets, this is an Excel workbook:
 
 drive_download("index-chicken-sheet")
 #> File downloaded:
-#> • 'index-chicken-sheet' <id: 1htzQFMfbFJGige4ds3khWRXNwgjPzOt2sKx-K2At16A>
+#> • 'index-chicken-sheet' <id: 1C_JbJK66Cdbz7WMIX34fvI90epVfUrWBQX3UiyapT5c>
 #> Saved locally as:
 #> • 'index-chicken-sheet.xlsx'
 ```
@@ -346,5 +346,5 @@ file.remove(c(
 #> [1] TRUE TRUE TRUE
 drive_find("index-chicken") |> drive_rm()
 #> File deleted:
-#> • 'index-chicken-sheet' <id: 1htzQFMfbFJGige4ds3khWRXNwgjPzOt2sKx-K2At16A>
+#> • 'index-chicken-sheet' <id: 1C_JbJK66Cdbz7WMIX34fvI90epVfUrWBQX3UiyapT5c>
 ```
