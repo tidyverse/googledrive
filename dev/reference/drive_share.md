@@ -95,7 +95,7 @@ file <- drive_example_remote("chicken_doc") |>
 #> Original file:
 #> • chicken_doc <id: 1X9pd4nOjl33zDFfTjw-_eFL7Qb9_g6VfVFDp1PPae94>
 #> Copied to file:
-#> • chicken-share.txt <id: 1J0CdyiDzNrIcHB1AOBPAdRUs_HlYeWxnNkjblezG0OM>
+#> • chicken-share.txt <id: 1LjeJi5-OSzJyTfC8lC5stvBstTFoQfkb6V-VIbH0mEw>
 
 # Let a specific person comment
 file <- file |>
@@ -108,7 +108,7 @@ file <- file |>
 #> • role = commenter
 #> • type = user
 #> For file:
-#> • chicken-share.txt <id: 1J0CdyiDzNrIcHB1AOBPAdRUs_HlYeWxnNkjblezG0OM>
+#> • chicken-share.txt <id: 1LjeJi5-OSzJyTfC8lC5stvBstTFoQfkb6V-VIbH0mEw>
 
 # Let a different specific person edit and customize the email notification
 file <- file |>
@@ -122,7 +122,7 @@ file <- file |>
 #> • role = writer
 #> • type = user
 #> For file:
-#> • chicken-share.txt <id: 1J0CdyiDzNrIcHB1AOBPAdRUs_HlYeWxnNkjblezG0OM>
+#> • chicken-share.txt <id: 1LjeJi5-OSzJyTfC8lC5stvBstTFoQfkb6V-VIbH0mEw>
 
 # Let anyone read the file
 file <- file |>
@@ -131,17 +131,17 @@ file <- file |>
 #> • role = reader
 #> • type = anyone
 #> For file:
-#> • chicken-share.txt <id: 1J0CdyiDzNrIcHB1AOBPAdRUs_HlYeWxnNkjblezG0OM>
+#> • chicken-share.txt <id: 1LjeJi5-OSzJyTfC8lC5stvBstTFoQfkb6V-VIbH0mEw>
 # Single-purpose wrapper function for this
 drive_share_anyone(file)
 #> Permissions updated:
 #> • role = reader
 #> • type = anyone
 #> For file:
-#> • chicken-share.txt <id: 1J0CdyiDzNrIcHB1AOBPAdRUs_HlYeWxnNkjblezG0OM>
+#> • chicken-share.txt <id: 1LjeJi5-OSzJyTfC8lC5stvBstTFoQfkb6V-VIbH0mEw>
 
 # Clean up
 drive_rm(file)
 #> File deleted:
-#> • chicken-share.txt <id: 1J0CdyiDzNrIcHB1AOBPAdRUs_HlYeWxnNkjblezG0OM>
+#> • chicken-share.txt <id: 1LjeJi5-OSzJyTfC8lC5stvBstTFoQfkb6V-VIbH0mEw>
 ```
