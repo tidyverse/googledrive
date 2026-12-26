@@ -48,10 +48,10 @@ src_file |>
 #> Original file:
 #> • chicken.txt <id: 1wOLeWVRkTb6lDmLRiOhg9iKM7DlN762Y>
 #> Copied to file:
-#> • chicken-rm.txt <id: 1KF8Hxl1eP2ykXfOpP7osZ2aQFmBQl2HP>
+#> • chicken-rm.txt <id: 1uO0j-sKY-39LVh6DG_5Nqo2oAYqvACGd>
 drive_rm("chicken-rm.txt")
 #> File deleted:
-#> • chicken-rm.txt <id: 1KF8Hxl1eP2ykXfOpP7osZ2aQFmBQl2HP>
+#> • chicken-rm.txt <id: 1uO0j-sKY-39LVh6DG_5Nqo2oAYqvACGd>
 
 # Create several more copies
 x1 <- src_file |>
@@ -59,23 +59,23 @@ x1 <- src_file |>
 #> Original file:
 #> • chicken.txt <id: 1wOLeWVRkTb6lDmLRiOhg9iKM7DlN762Y>
 #> Copied to file:
-#> • chicken-abc.txt <id: 1BcgXZr7w1pcxoxnFAItZlK9sjn1O86au>
+#> • chicken-abc.txt <id: 1A-6mifnFV1FyH3IP3Z3QinQG7rWh-9Ro>
 drive_cp(src_file, name = "chicken-def.txt")
 #> Original file:
 #> • chicken.txt <id: 1wOLeWVRkTb6lDmLRiOhg9iKM7DlN762Y>
 #> Copied to file:
-#> • chicken-def.txt <id: 1AO5VcLu_T1lx0Qu9QXDbJjU7utUxNh2r>
+#> • chicken-def.txt <id: 1eXSfpG_Gtez6REh9nlyFmP007LuF3mwp>
 x2 <- src_file |>
   drive_cp(name = "chicken-ghi.txt")
 #> Original file:
 #> • chicken.txt <id: 1wOLeWVRkTb6lDmLRiOhg9iKM7DlN762Y>
 #> Copied to file:
-#> • chicken-ghi.txt <id: 1zwxH7B_7cnW_Imtl1RZypPSQqNj_C8GQ>
+#> • chicken-ghi.txt <id: 1m6Rg7-IphB9-ti9mo5G0wzOONzWjw_cK>
 
 # Remove the copies all at once, specified in different ways
 drive_rm(x1, "chicken-def.txt", as_id(x2))
 #> Files deleted:
-#> • chicken-abc.txt <id: 1BcgXZr7w1pcxoxnFAItZlK9sjn1O86au>
-#> • chicken-def.txt <id: 1AO5VcLu_T1lx0Qu9QXDbJjU7utUxNh2r>
-#> • chicken-ghi.txt <id: 1zwxH7B_7cnW_Imtl1RZypPSQqNj_C8GQ>
+#> • chicken-abc.txt <id: 1A-6mifnFV1FyH3IP3Z3QinQG7rWh-9Ro>
+#> • chicken-def.txt <id: 1eXSfpG_Gtez6REh9nlyFmP007LuF3mwp>
+#> • chicken-ghi.txt <id: 1m6Rg7-IphB9-ti9mo5G0wzOONzWjw_cK>
 ```
