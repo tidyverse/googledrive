@@ -94,7 +94,7 @@ a tibble with one row per file.
 # Create a shortcut in the default location with the default name
 sc1 <- shortcut_create(src_file)
 #> Created Drive file:
-#> • chicken_sheet <id: 1NnPUSCWFoIDuUHS4Nde0xwKww4emiQxh>
+#> • chicken_sheet <id: 1RP9ALi3VmDUY_1E0XKpuSQaGk4b0f514>
 #> With MIME type:
 #> • application/vnd.google-apps.shortcut
 # This shortcut could now be moved, renamed, etc.
@@ -104,7 +104,7 @@ sc2 <- src_file |>
   shortcut_create(name = "chicken_sheet_second_shortcut")
 #> Created Drive file:
 #> • chicken_sheet_second_shortcut
-#>   <id: 1VUr5aKkSkB8iaVw_1Sbsa_yL5AqC03_7>
+#>   <id: 1iZvVP3D_4dHgN1FBWjgiJB9CzabrgY1W>
 #> With MIME type:
 #> • application/vnd.google-apps.shortcut
 
@@ -112,13 +112,13 @@ sc2 <- src_file |>
 folder <- drive_mkdir("chicken_sheet_shortcut_folder")
 #> Created Drive file:
 #> • chicken_sheet_shortcut_folder
-#>   <id: 1zYpJvMdjr06zONJ5xNCVd68fKcvUMLHE>
+#>   <id: 1UHYDnAI_zr9iy89fNQFHeD08Po1IZ-eD>
 #> With MIME type:
 #> • application/vnd.google-apps.folder
 sc3 <- src_file |>
   shortcut_create(folder)
 #> Created Drive file:
-#> • chicken_sheet <id: 1bL-gfffQiKezKSS_AgCLdcKnNG_Lyub4>
+#> • chicken_sheet <id: 1jCiMVFTcD_CX4mDSySzooP-kljiYckFY>
 #> With MIME type:
 #> • application/vnd.google-apps.shortcut
 
@@ -127,9 +127,9 @@ sc3 <- src_file |>
 #> # A dribble: 3 × 3
 #>   name                          id       drive_resource   
 #>   <chr>                         <drv_id> <list>           
-#> 1 chicken_sheet                 1bL-gff… <named list [35]>
-#> 2 chicken_sheet_second_shortcut 1VUr5aK… <named list [35]>
-#> 3 chicken_sheet                 1NnPUSC… <named list [35]>
+#> 1 chicken_sheet                 1jCiMVF… <named list [35]>
+#> 2 chicken_sheet_second_shortcut 1iZvVP3… <named list [35]>
+#> 3 chicken_sheet                 1RP9ALi… <named list [35]>
 
 # Confirm the shortcuts all target the original file
 dat <- dat |>
@@ -145,10 +145,10 @@ as_id(src_file)
 # Clean up
 drive_rm(sc1, sc2, sc3, folder)
 #> Files deleted:
-#> • chicken_sheet <id: 1NnPUSCWFoIDuUHS4Nde0xwKww4emiQxh>
+#> • chicken_sheet <id: 1RP9ALi3VmDUY_1E0XKpuSQaGk4b0f514>
 #> • chicken_sheet_second_shortcut
-#>   <id: 1VUr5aKkSkB8iaVw_1Sbsa_yL5AqC03_7>
-#> • chicken_sheet <id: 1bL-gfffQiKezKSS_AgCLdcKnNG_Lyub4>
+#>   <id: 1iZvVP3D_4dHgN1FBWjgiJB9CzabrgY1W>
+#> • chicken_sheet <id: 1jCiMVFTcD_CX4mDSySzooP-kljiYckFY>
 #> • chicken_sheet_shortcut_folder
-#>   <id: 1zYpJvMdjr06zONJ5xNCVd68fKcvUMLHE>
+#>   <id: 1UHYDnAI_zr9iy89fNQFHeD08Po1IZ-eD>
 ```

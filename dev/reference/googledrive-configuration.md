@@ -75,23 +75,23 @@ the the withr package (<https://withr.r-lib.org>).
 # message: "Created Drive file"
 (x <- drive_create("drive-quiet-demo", type = "document"))
 #> Created Drive file:
-#> • drive-quiet-demo <id: 1n8-cel9RtZsv38nh8OJGuYI0El9SXB3mACLliRpQSnA>
+#> • drive-quiet-demo <id: 1jHFLaGcBIStzv6z_5NF5UjodC9tG_FwTFDlXfzN6b50>
 #> With MIME type:
 #> • application/vnd.google-apps.document
 #> # A dribble: 1 × 3
 #>   name             id       drive_resource   
 #>   <chr>            <drv_id> <list>           
-#> 1 drive-quiet-demo 1n8-cel… <named list [38]>
+#> 1 drive-quiet-demo 1jHFLaG… <named list [39]>
 
 # message: "File updated"
 x <- drive_update(x, starred = TRUE)
 #> File updated:
-#> • drive-quiet-demo <id: 1n8-cel9RtZsv38nh8OJGuYI0El9SXB3mACLliRpQSnA>
+#> • drive-quiet-demo <id: 1jHFLaGcBIStzv6z_5NF5UjodC9tG_FwTFDlXfzN6b50>
 drive_reveal(x, "starred")
 #> # A dribble: 1 × 4
 #>   name             starred id       drive_resource   
 #>   <chr>            <lgl>   <drv_id> <list>           
-#> 1 drive-quiet-demo TRUE    1n8-cel… <named list [38]>
+#> 1 drive-quiet-demo TRUE    1jHFLaG… <named list [39]>
 
 # suppress messages for a small amount of code
 with_drive_quiet(
@@ -103,7 +103,7 @@ x$name
 # message: "File updated"
 x <- drive_update(x, media = drive_example_local("chicken.txt"))
 #> File updated:
-#> • drive-quiet-works <id: 1n8-cel9RtZsv38nh8OJGuYI0El9SXB3mACLliRpQSnA>
+#> • drive-quiet-works <id: 1jHFLaGcBIStzv6z_5NF5UjodC9tG_FwTFDlXfzN6b50>
 
 # suppress messages within a specific scope, e.g. function
 unstar <- function(y) {
@@ -115,10 +115,10 @@ drive_reveal(x, "starred")
 #> # A dribble: 1 × 4
 #>   name              starred id       drive_resource   
 #>   <chr>             <lgl>   <drv_id> <list>           
-#> 1 drive-quiet-works FALSE   1n8-cel… <named list [38]>
+#> 1 drive-quiet-works FALSE   1jHFLaG… <named list [39]>
 
 # Clean up
 drive_rm(x)
 #> File deleted:
-#> • drive-quiet-works <id: 1n8-cel9RtZsv38nh8OJGuYI0El9SXB3mACLliRpQSnA>
+#> • drive-quiet-works <id: 1jHFLaGcBIStzv6z_5NF5UjodC9tG_FwTFDlXfzN6b50>
 ```
