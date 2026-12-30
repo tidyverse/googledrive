@@ -113,7 +113,7 @@ chicken_csv <- drive_example_local("chicken.csv") |>
 #> Local file:
 #> • /home/runner/work/_temp/Library/googledrive/extdata/example_files/chicken.csv
 #> Uploaded into Drive file:
-#> • chicken-upload.csv <id: 1ajsnr9LJr198D0SmWIYqkZTHVCM9uX_h>
+#> • chicken-upload.csv <id: 1fkNP6eBbVdTSDpgJwGjzw9LxqDnP-79f>
 #> With MIME type:
 #> • text/csv
 
@@ -127,7 +127,7 @@ chicken_sheet <- drive_example_local("chicken.csv") |>
 #> • /home/runner/work/_temp/Library/googledrive/extdata/example_files/chicken.csv
 #> Uploaded into Drive file:
 #> • chicken-sheet-upload
-#>   <id: 1hpr-MmGf-SHZALvqDqkc2Y1ws4xIOoiIiRvgBHZ9c34>
+#>   <id: 112eAGkJsW1OS0bBWq7SnBZpWQJxKwsSCUMy9fIWBHi4>
 #> With MIME type:
 #> • application/vnd.google-apps.spreadsheet
 
@@ -138,8 +138,8 @@ drive_browse(chicken_sheet)
 drive_find("chicken.*upload") |> drive_rm()
 #> Files deleted:
 #> • chicken-sheet-upload
-#>   <id: 1hpr-MmGf-SHZALvqDqkc2Y1ws4xIOoiIiRvgBHZ9c34>
-#> • chicken-upload.csv <id: 1ajsnr9LJr198D0SmWIYqkZTHVCM9uX_h>
+#>   <id: 112eAGkJsW1OS0bBWq7SnBZpWQJxKwsSCUMy9fIWBHi4>
+#> • chicken-upload.csv <id: 1fkNP6eBbVdTSDpgJwGjzw9LxqDnP-79f>
 
 # Upload a file and, at the same time, star it
 chicken <- drive_example_local("chicken.jpg") |>
@@ -147,7 +147,7 @@ chicken <- drive_example_local("chicken.jpg") |>
 #> Local file:
 #> • /home/runner/work/_temp/Library/googledrive/extdata/example_files/chicken.jpg
 #> Uploaded into Drive file:
-#> • chicken.jpg <id: 18QVmVggWS2mcrw1NIcyQ0GFVd6i8bEYE>
+#> • chicken.jpg <id: 1-GO8fAg3Kz20YMqyBLBR6FJT58z9h5eu>
 #> With MIME type:
 #> • image/jpeg
 
@@ -158,13 +158,13 @@ purrr::pluck(chicken, "drive_resource", 1, "starred")
 # Clean up
 drive_rm(chicken)
 #> File deleted:
-#> • chicken.jpg <id: 18QVmVggWS2mcrw1NIcyQ0GFVd6i8bEYE>
+#> • chicken.jpg <id: 1-GO8fAg3Kz20YMqyBLBR6FJT58z9h5eu>
 
 # `overwrite = FALSE` errors if something already exists at target filepath
 # THIS WILL ERROR!
 drive_create("name-squatter-upload")
 #> Created Drive file:
-#> • name-squatter-upload <id: 19Rd0hUOQ5EPUR-pOtlIuvCq-yKwSKDOc>
+#> • name-squatter-upload <id: 1N3zjhb_d-cnIgYEL4UjZSWZk1vIAe7o5>
 #> With MIME type:
 #> • application/octet-stream
 drive_example_local("chicken.jpg") |>
@@ -174,7 +174,7 @@ drive_example_local("chicken.jpg") |>
   )
 #> Error in check_for_overwrite(params[["parents"]], params[["name"]], overwrite): 1 item already exists at the target filepath and `overwrite =
 #> FALSE`:
-#> • name-squatter-upload <id: 19Rd0hUOQ5EPUR-pOtlIuvCq-yKwSKDOc>
+#> • name-squatter-upload <id: 1N3zjhb_d-cnIgYEL4UjZSWZk1vIAe7o5>
 
 # `overwrite = TRUE` moves the existing item to trash, then proceeds
 chicken <- drive_example_local("chicken.jpg") |>
@@ -183,18 +183,18 @@ chicken <- drive_example_local("chicken.jpg") |>
     overwrite = TRUE
   )
 #> File trashed:
-#> • name-squatter-upload <id: 19Rd0hUOQ5EPUR-pOtlIuvCq-yKwSKDOc>
+#> • name-squatter-upload <id: 1N3zjhb_d-cnIgYEL4UjZSWZk1vIAe7o5>
 #> Local file:
 #> • /home/runner/work/_temp/Library/googledrive/extdata/example_files/chicken.jpg
 #> Uploaded into Drive file:
-#> • name-squatter-upload <id: 1AvgcerqUOoXsS93AbKc_cvpnVvM4hqdD>
+#> • name-squatter-upload <id: 1Ew6nxH54LZMoDKSH6rb5eAd2oRMIEj8_>
 #> With MIME type:
 #> • image/jpeg
 
 # Clean up
 drive_rm(chicken)
 #> File deleted:
-#> • name-squatter-upload <id: 1AvgcerqUOoXsS93AbKc_cvpnVvM4hqdD>
+#> • name-squatter-upload <id: 1Ew6nxH54LZMoDKSH6rb5eAd2oRMIEj8_>
 
 if (FALSE) { # \dontrun{
 # Upload to a shared drive:
