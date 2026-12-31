@@ -59,13 +59,13 @@ x <- drive_example_remote("chicken.csv") |>
 #> Original file:
 #> • chicken.csv <id: 1VOh6wWbRfuQLxbLg87o58vxJt95SIiZ7>
 #> Copied to file:
-#> • Copy of chicken.csv <id: 1-CpbA7XF1l1BMkNBuBbM-Kr-B8wnnDtJ>
+#> • Copy of chicken.csv <id: 1jCmlgw4KaP4b7K4Jt3fVZ1CTrPe5NMtO>
 
 # Update the file with new media
 x <- x |>
   drive_update(drive_example_local("chicken.txt"))
 #> File updated:
-#> • Copy of chicken.csv <id: 1-CpbA7XF1l1BMkNBuBbM-Kr-B8wnnDtJ>
+#> • Copy of chicken.csv <id: 1jCmlgw4KaP4b7K4Jt3fVZ1CTrPe5NMtO>
 
 # Update the file with new metadata.
 # Notice here `name` is not an argument of `drive_update()`, we are passing
@@ -73,7 +73,7 @@ x <- x |>
 x <- x |>
   drive_update(name = "CHICKENS!")
 #> File updated:
-#> • 'CHICKENS!' <id: 1-CpbA7XF1l1BMkNBuBbM-Kr-B8wnnDtJ>
+#> • 'CHICKENS!' <id: 1jCmlgw4KaP4b7K4Jt3fVZ1CTrPe5NMtO>
 
 # Update the file with new media AND new metadata
 x <- x |>
@@ -82,10 +82,10 @@ x <- x |>
     name = "chicken-poem-again.txt"
   )
 #> File updated:
-#> • chicken-poem-again.txt <id: 1-CpbA7XF1l1BMkNBuBbM-Kr-B8wnnDtJ>
+#> • chicken-poem-again.txt <id: 1jCmlgw4KaP4b7K4Jt3fVZ1CTrPe5NMtO>
 
 # Clean up
 drive_rm(x)
 #> File deleted:
-#> • chicken-poem-again.txt <id: 1-CpbA7XF1l1BMkNBuBbM-Kr-B8wnnDtJ>
+#> • chicken-poem-again.txt <id: 1jCmlgw4KaP4b7K4Jt3fVZ1CTrPe5NMtO>
 ```
