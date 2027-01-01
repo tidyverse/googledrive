@@ -15,14 +15,14 @@
 Source:
 [`DESCRIPTION`](https://github.com/tidyverse/googledrive/blob/main/DESCRIPTION)
 
-D'Agostino McGowan L, Bryan J (2026). *googledrive: An Interface to
+D'Agostino McGowan L, Bryan J (2027). *googledrive: An Interface to
 Google Drive*. R package version 2.2.0.9000,
 <https://googledrive.tidyverse.org>.
 
     @Manual{,
       title = {googledrive: An Interface to Google Drive},
       author = {Lucy {D'Agostino McGowan} and Jennifer Bryan},
-      year = {2026},
+      year = {2027},
       note = {R package version 2.2.0.9000},
       url = {https://googledrive.tidyverse.org},
     }
